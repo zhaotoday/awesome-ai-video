@@ -2,7 +2,7 @@
 
 > **承接 AI 漫剧相关应用开发，有需要请加 QQ：`6421664`**
 
-AI 视频生产资源索引。收录产品与官网、短剧 / 漫剧产线、导演台与预演、一键短视频、高光切片与混剪、时间线剪辑器、字幕与本地化、多平台分发、照片套爆款模板、ComfyUI × MiniMax H3、Agent 框架与 Skills、手绘讲解与白板动画、模型网关、画布工作台，以及云厂商智剪 / 高光 API。
+AI 视频生产资源索引。收录产品与官网、短剧 / 漫剧产线、导演台与预演、一键短视频、高光切片与混剪、时间线剪辑器、字幕与本地化、多平台分发、照片套爆款模板、ComfyUI × MiniMax H3、Agent 框架与 Skills、手绘讲解与白板动画、模型网关、画布工作台、语音、配音与转写，以及云厂商智剪 / 高光 API。
 
 GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同一子类里按知名度排列。
 
@@ -221,14 +221,10 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 ## Agent 框架、数字人与运行时
 
 - [OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) `45,004` — 开源多智能体互动课堂：一键拉起沉浸式多 Agent 学习现场，而不是单模型问答。
-- [pipecat](https://github.com/pipecat-ai/pipecat) `17,502` — 开源实时语音和多模态 Agent 框架，由 Daily 维护。
-- [agents](https://github.com/livekit/agents) `15,398` — LiveKit 实时语音 / 视频 AI Agent 框架，用来搭可通话、可看视频的实时智能体。
 - [Fay](https://github.com/xszyou/Fay) `13,662` — Fay：把 2.5D/3D/移动/PC/网页数字人或 OpenAI 兼容 / DeepSeek 大模型接到真实业务系统的 Agent 框架。
 - [LiveTalking](https://github.com/lipku/LiveTalking) `11,447` — 实时交互数字人：流式音视频驱动口型和形象，适合对话和直播出镜。
-- [ten-framework](https://github.com/TEN-framework/ten-framework) `11,249` — 开源对话式语音 AI Agent 框架，面向实时多轮语音交互与工具调用。
 - [voltagent](https://github.com/VoltAgent/voltagent) `11,021` — 开源 TypeScript AI Agent 工程平台：在框架之上提供可观测、可编排的 Agent 工程化能力。
 - [open-multi-agent](https://github.com/open-multi-agent/open-multi-agent) `7,086` — 可自托管 TypeScript Agent 运行时：高风险动作先等不可篡改的审批，每次运行留下可离线逐字节核验的记录。
-- [openai-agents-js](https://github.com/openai/openai-agents-js) `4,039` — OpenAI Agents JS/TS SDK：轻量多 Agent 与语音工作流，提供商无关，可接 OpenAI 及其他 API。
 - [VideoAgent](https://github.com/HKUDS/VideoAgent) `2,173` — EMNLP 2026 VideoAgent：视频理解、剪辑与重制一体的 Agent 框架，一条链路做看懂、剪开、再生成。
 - [agentdown](https://github.com/codexiaoke/agentdown) `18` — Vue 3 的 Agent-native Markdown UI runtime：markdown-it 解析 + pretext 排版 + AGUI 组件/事件，给 Tool / Team Mode 做前端。
 
@@ -290,19 +286,26 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [dsh-plugin-aigc-canvas](https://github.com/HuanLinOTO/dsh-plugin-aigc-canvas) `19` — DeepSeek Harness 插件：无限画布，带 ffmpeg 后处理和重抽。
 - [MagicPot](https://github.com/MagicPotTeam/MagicPot-Terrarium) `16` — 桌面 AI 工作台：把对话、ComfyUI、参考画布和视频生成放在同一个客户端里。
 
-## 语音、下载与后处理
+## 语音、配音与转写
 
 - [VoiceStudio](https://github.com/debpalash/VoiceStudio) `119,864` — 本地 ElevenLabs 替代：克隆、音色设计、视频配音、听写、转写与有声书，宣称覆盖 646 种语言。
+- [pipecat](https://github.com/pipecat-ai/pipecat) `17,502` — 开源实时语音和多模态 Agent 框架，由 Daily 维护。
 - [VideoCaptioner](https://github.com/WEIFENG2333/VideoCaptioner) `16,650` — 卡卡字幕助手：语音识别、字幕断句与校正、翻译、烧录一条链，提供 CLI 和桌面界面，也可交给 Claude Code Skill。
+- [agents](https://github.com/livekit/agents) `15,398` — LiveKit 实时语音 / 视频 AI Agent 框架，用来搭可通话、可看视频的实时智能体。
+- [ten-framework](https://github.com/TEN-framework/ten-framework) `11,249` — 开源对话式语音 AI Agent 框架，面向实时多轮语音交互与工具调用。
+- [openai-agents-js](https://github.com/openai/openai-agents-js) `4,039` — OpenAI Agents JS/TS SDK：轻量多 Agent 与语音工作流，提供商无关，可接 OpenAI 及其他 API。
+- [violin](https://github.com/shang-zhu/violin) `1,090` — 开源视频翻译 Skill。
+- [Drama3-Studio](https://github.com/nkxx188/Drama3-Studio) `304` — 第三方本地配音台（MIT）：在 Windows 上跑 Fish Audio Drama 3，做语音生成、声线克隆、多人对话和录音修改。
+- [browser-whisper](https://github.com/tanpreetjolly/browser-whisper) `237` — 浏览器里的本地语音转写：WebGPU 跑 Whisper、Moonshine 和 Parakeet，音视频不出本机。
+- [ComfyUI-Drama3](https://github.com/PedroMarinhoDev/ComfyUI-Drama3) `196` — ComfyUI 里的 Fish Audio 配音节点：克隆声线、生成对白，并带语音识别。
+
+## 下载与后处理
+
 - [VidBee](https://github.com/nexmoe/VidBee) `11,227` — YouTube / TikTok / B 站等 1000+ 站点下载或导入本地片，本机做可检索转写，再用自选模型摘要、翻译、问答。
 - [mediabunny](https://github.com/Vanilagy/mediabunny) `7,571` — 纯 TypeScript 的浏览器媒体工具包：读写并转换 MP4、WebM、MP3、HLS 等，走 WebCodecs，可当网页里的 FFmpeg。
 - [remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks) `6,574` — 去掉图像 / 视频上可见与隐式 AI 水印及来源元数据：SynthID、C2PA、EXIF / IPTC / XMP 等，Python 库 + CLI。
-- [violin](https://github.com/shang-zhu/violin) `1,090` — 开源视频翻译 Skill。
 - [video-analyse](https://github.com/ta867070117/video-analyse) `659` — 短视频解析接口：覆盖抖音、快手、小红书、微博等平台的去水印解析，给下载和二次加工接 API。
-- [Drama3-Studio](https://github.com/nkxx188/Drama3-Studio) `304` — 第三方本地配音台（MIT）：在 Windows 上跑 Fish Audio Drama 3，做语音生成、声线克隆、多人对话和录音修改。
-- [browser-whisper](https://github.com/tanpreetjolly/browser-whisper) `237` — 浏览器里的本地语音转写：WebGPU 跑 Whisper、Moonshine 和 Parakeet，音视频不出本机。
 - [turbores](https://github.com/Vanilagy/turbores) `215` — 浏览器里的 WASM Apple ProRes 解码器：支持 422 / 4444 各档，可和 Mediabunny、WebCodecs 一起用。
-- [ComfyUI-Drama3](https://github.com/PedroMarinhoDev/ComfyUI-Drama3) `196` — ComfyUI 里的 Fish Audio 配音节点：克隆声线、生成对白，并带语音识别。
 
 ## 精选清单与免费 AI 资源
 
