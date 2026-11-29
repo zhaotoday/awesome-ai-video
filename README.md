@@ -2,7 +2,7 @@
 
 > **承接 AI 漫剧相关应用开发，有需要请加 QQ：`6421664`**
 
-AI 视频生产资源索引。收录产品与官网、短剧 / 漫剧产线、导演台与预演、一键短视频、高光切片与混剪、时间线剪辑器、字幕与本地化、多平台分发、照片套爆款模板、ComfyUI × MiniMax H3、Agent 框架与 Skills、模型网关、画布工作台，以及云厂商智剪 / 高光 API。
+AI 视频生产资源索引。收录产品与官网、短剧 / 漫剧产线、导演台与预演、一键短视频、高光切片与混剪、时间线剪辑器、字幕与本地化、多平台分发、照片套爆款模板、ComfyUI × MiniMax H3、Agent 框架与 Skills、手绘讲解与白板动画、模型网关、画布工作台，以及云厂商智剪 / 高光 API。
 
 GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同一子类里按知名度排列。
 
@@ -249,7 +249,6 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [manju-laoli-skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) `3,370` — 漫剧老李：短剧和漫剧导演 Skill 套装，覆盖剧本、资产、分镜、打戏和质检，提示词可投喂 Seedance 或 MiniMax H3。
 - [awesome-short-drama-skills](https://github.com/UnderleveledBuilder/awesome-short-drama-skills) `2,947` — AI 短剧 / 漫剧 Agent Skill 精选：剧本、改编、分镜，以及 Seedance、可灵、MiniMax 等模型的视频提示词，给 Claude Code、Codex、千问、豆包和 OpenClaw 用。
 - [awesome-seedance](https://github.com/LearnPrompt/awesome-seedance) `2,679` — Seedance 2.5 / 2.0 提示词和可安装视频 Skill，案例回溯到原帖，并从 goodcase.ai 每日同步。
-- [story-to-handdrawn-video](https://github.com/gnipbao/story-to-handdrawn-video) `2,560` — 把中文故事或一组图做成手绘日记漫画动画，输出无声 MP4。
 - [awesome-seedance-2-prompts](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts) `2,262` — 2000+ 精选 Seedance 2.0 视频提示词：电影、动漫、UGC、广告、梗图；含 API、角色一致性与进阶工作流。
 - [short-drama](https://github.com/0xsline/short-drama) `1,691` — 短剧剧本 Skill：从选题、分集写到自检、合规和出海改编。
 - [ai-manju-skills](https://github.com/zhanghao123vip/ai-manju-skills) `1,068` — 按题材拆开的漫剧 Skill：点子到企划、资产提示词、分集剧本、分镜和视频提示词。
@@ -269,6 +268,14 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [dsh-directorx](https://github.com/LaplaceYoung/dsh-directorx) `52` — DeepSeek Harness 插件：视频、图像和音频 Skill，并可配置视觉和视频模型。
 - [Generative-Media-Skills](https://github.com/SamurAIGPT/Generative-Media-Skills) `52` — 给 Claude Code / Cursor / Gemini CLI 用的多模态生成 Skills，经 muapi.ai 出图、视频和音频。
 - [Speclip 短剧解说 Skill](https://skillsmp.com/creators/linyqh/speclip-skills/short-drama-video-drama-explainer) — SkillsMP 上的 drama-explainer：解说配音穿插原片高张力片段，产出可剪脚本、配音、分镜和短剧解说成片。
+
+## 手绘讲解与白板动画
+
+- [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) `7,879` — 给编程 Agent 的艺术动画 Skill，用代码把画面画出来并让它动，覆盖多种艺术风格和 9 种解说语法，也可做白板与口播片段。
+- [srt-whiteboard-animation](https://github.com/geeklee/srt-whiteboard-animation) `5,907` — 把 SRT 字幕做成暖米黄纸底的白板手绘动画，按字幕顺序连续落笔，先铺线稿再上色，导出 MP4。
+- [story-to-handdrawn-video](https://github.com/gnipbao/story-to-handdrawn-video) `2,560` — 把中文故事或一组图做成手绘日记漫画动画，逐层绘制或翻书，输出无声 MP4。
+- [sweety-handdraw-video](https://github.com/threerocks/sweety-handdraw-video) `1,314` — 从主题、文章或故事做成边画边讲的有声手绘视频，逐笔描线、手写文字，并用 VoiceStudio 对齐配音。
+- [cs-board](https://github.com/ChenShuo2004/cs-board) `817` — 本地优先的白板动画工作台，用参考声音和中文文案完成音色克隆、插画、对象级手绘与成片合成。
 
 ## 无限画布、生成工作室与演示视频
 
