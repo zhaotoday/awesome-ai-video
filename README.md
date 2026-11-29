@@ -265,6 +265,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [juben](https://github.com/VanGong1999/juben) `194` — 短剧策划和写作平台：多个 Agent 协作出大纲、人物小传和剧本提示词。
 - [video-shotcraft-dsh](https://github.com/kingselyjoe/video-shotcraft-dsh) `185` — video-shotcraft 的 DeepSeek Harness 版：用镜头配方卡和 Remotion 模板做产品视频。
 - [video-skills-toolkit](https://github.com/bozhouDev/video-skills-toolkit) `170` — Remotion 用的视频 Skill：口播、素描故事，以及音频转字幕。
+- [ecom-video-seedance-prompt](https://github.com/liangdabiao/ecom-video-seedance-prompt) `139` — 带货视频复刻 Skill：用视觉模型把爆款拆成镜头卡，再写成可直接粘贴进即梦 Seedance 的提示词，支持忠实复刻、自然流和付费流。
 - [dsh-directorx](https://github.com/LaplaceYoung/dsh-directorx) `52` — DeepSeek Harness 插件：视频、图像和音频 Skill，并可配置视觉和视频模型。
 - [Generative-Media-Skills](https://github.com/SamurAIGPT/Generative-Media-Skills) `52` — 给 Claude Code / Cursor / Gemini CLI 用的多模态生成 Skills，经 muapi.ai 出图、视频和音频。
 - [Speclip 短剧解说 Skill](https://skillsmp.com/creators/linyqh/speclip-skills/short-drama-video-drama-explainer) — SkillsMP 上的 drama-explainer：解说配音穿插原片高张力片段，产出可剪脚本、配音、分镜和短剧解说成片。
