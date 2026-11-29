@@ -51,6 +51,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [TapNow](https://app.tapnow.media/) — TapNow：智能体创意画布，把电商广告、短片和生成项目放在同一块画布上。
 - [Takeboard](https://fourques.github.io/Takeboard/) — Takeboard：在浏览器里打开的 ComfyUI 向创作画布。
 - [Helios](https://helios.sdd.cash/gallery) — 自托管生成式 AI 桌面端的作品廊，可看图像和视频生成结果。开源仓库在生成工作室一节。
+- [Nor Canvas](https://norcanvas.com/) — 托管的 AI 无限画布工作台，可在画布上生成并组合图片、文本和短视频。生成需登录，按积分预付，不自动续费。
 
 ### 短剧、漫剧与成片
 
