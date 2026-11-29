@@ -2,7 +2,7 @@
 
 > **承接 AI 漫剧相关应用开发，有需要请加 QQ：`6421664`**
 
-AI 视频生产资源索引。收录产品与官网、短剧 / 漫剧产线、导演台与预演、一键短视频、高光切片与混剪、时间线剪辑器、字幕与本地化、多平台分发、照片套爆款模板、ComfyUI × MiniMax H3、Agent 框架与 Skills、手绘讲解与白板动画、模型网关、画布工作台，以及云厂商智剪 / 高光 API。
+AI 视频生产资源索引。收录产品与官网、短剧 / 漫剧产线、导演台与预演、一键短视频、高光切片与混剪、时间线剪辑器、字幕与本地化、多平台分发、照片套爆款模板、ComfyUI × MiniMax H3、Agent 框架与 Skills、手绘讲解与白板动画、模型网关、画布工作台、云厂商智剪 / 高光 API，以及 GEO 内容与引用。
 
 GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同一子类里按知名度排列。
 
@@ -257,6 +257,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [video-production-skills](https://github.com/Pluviobyte/video-production-skills) `724` — 可复用的 AI 视频制作 Skills：创作、复刻、动效、片头与质检，按工序拆成技能而不是一次性提示词。
 - [short-drama-factory](https://github.com/lixiaoxiao9888-create/short-drama-factory) `713` — 短剧剧本引擎：一句创意或一部网文生成多集剧本，带付费点设计，只做到剧本、不生成视频。
 - [video-recap-skills](https://github.com/zenstory-ai/video-recap-skills) `661` — 视频解说 Skill：自动切镜头、看画面写解说、配音合成，并可导出剪映草稿。
+- [article2media](https://github.com/threerocks/article2media) `594` — 给 Claude Code / Codex 的内容改编 Skill：把文章或抖音、B 站、YouTube 做成小红书图文、杂志长图、公众号排版，以及带本地配音和逐字字幕的竖屏口播短视频。
 - [chaojifeng-video-design](https://github.com/mileson/chaojifeng-video-design) `565` — 给 Agent 的视频设计 Skill：主线、分镜、声画节奏、制作和验收。
 - [XiaoLuo-AI-Drama-Skill](https://github.com/zhurui0523/XiaoLuo-AI-Drama-Skill) `534` — 小洛 AI 短剧 Skill。
 - [marketplace](https://github.com/aiskillstore/marketplace) `505` — 面向 Claude / Codex / Claude Code 的技能市场：安全审计、一键安装、质量核验后再上架。
@@ -338,3 +339,9 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [阿里云 高燃混剪参数](https://help.aliyun.com/zh/ims/use-cases/create-highlight-videos) — 阿里云高燃混剪参数说明：SmoothHighlight 等策略，以及 InputConfig / EditingConfig 的配置与示例。
 - [阿里云 SubmitScreenMediaHighlightsJob](https://www.alibabacloud.com/help/zh/ims/developer-reference/api-ice-2020-11-09-submitscreenmediahighlightsjob) — SubmitScreenMediaHighlightsJob：提交高燃混剪异步任务，输入短剧等素材，自动识别高光并回调任务 ID。
 - [百度智能云 VOD](https://cloud.baidu.com/doc/VOD/s/1m5lxhdlf) — 百度智能云 VOD：采集上传、存储、智能处理、审核、分发到播放的一站式点播，可挂工作流做媒资处理。
+
+## GEO 内容与引用
+
+- [cn-geo-citation-dataset](https://github.com/WENDAOstudy/cn-geo-citation-dataset) `177` — 中文生成式搜索的结构化引用语料：约 21.4 万条记录、12 个平台端口，按提问意图、行业和时间敏感度等维度整理成 JSONL。
+- [geo-console](https://github.com/honestTai/geo-console) `41` — 可自托管的 GEO 工作台：用 DeepSeek、Kimi、豆包、千问、元宝的搜索 API 采样并留存回答，再做官网审计、内容修订和同条件复测。
+- [ai-content-forge](https://github.com/TD-yios/ai-content-forge) `10` — 一条命令部署的 GEO / SEO 内容系统：按关键词生成文章，并分发到 20 多个内容平台，也可发到自建站。
