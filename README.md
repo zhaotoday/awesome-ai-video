@@ -18,6 +18,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [CutAgent](https://cutagent.online/) — CutAgent：汇总本地 TTS、ASR、视频处理与工作站部署的一键启动整合，偏分镜 / 广告向剪辑环境。
 - [Barz Studio](https://barzvideo.com/) — 浏览器说唱歌词视频：导入音轨，自动或手动画轴，节拍驱动画面，导出竖屏 WebM。不生成歌曲、人声或 AI 画面。
 - [Vidmoat](https://vidmoat.com/) — 把素材交给 Agent，在可改的时间线上切镜、加字幕和调色；Claude、Cursor 也能经 MCP 改同一条时间线，导出 MP4。
+- [Remotion](https://www.remotion.dev/) — 用 React 编写视频并渲染成 MP4，给人和编程 Agent 共用的程序化成片框架。
 
 ### 模型
 
@@ -44,6 +45,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [新片场 Shotlab](https://aigc.xinpianchang.com/) — 新片场 Shotlab：节点式无限画布，把图片、视频、音乐、分镜和剪辑串在一起，支持文生视频、参考生视频和首尾帧。
 - [TapNow](https://app.tapnow.media/) — TapNow：智能体创意画布，把电商广告、短片和生成项目放在同一块画布上。
 - [Takeboard](https://fourques.github.io/Takeboard/) — Takeboard：在浏览器里打开的 ComfyUI 向创作画布。
+- [Helios](https://helios.sdd.cash/gallery) — 自托管生成式 AI 桌面端的作品廊，可看图像和视频生成结果。开源仓库在生成工作室一节。
 
 ### 短剧、漫剧与成片
 
@@ -58,6 +60,9 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [有戏 AI](https://youxi.fullpeace.net/) — 有戏 AI：从剧本到成片的短剧创作工具。
 - [GenFlick](https://genflick.com/) — 电影、剧集、音乐视频和广告的 AI 制片厂：同一组角色跨镜头保持一致，覆盖分镜、成片和首映页。
 - [AlphaDrama](https://www.getalphadrama.com) — 小说或剧本转竖屏分集短剧：角色跨镜保持同一张脸，带分镜、配音和字幕；也可以用商品图做带货短片。
+- [Pixmax](https://www.pixmax.cn/) — AI 短剧和漫剧平台：在无限画布上从故事、生图、成片走到配音。
+- [OpenTalking](https://www.opentalking.net/) — 可私有部署的 AI 数字人，支持实时对话。开源仓库在数字人一节。
+- [AIGCPanel](https://aigcpanel.com/) — 本地数字人系统，做视频合成、声音合成和声音克隆。开源仓库在数字人一节。
 
 ### 字幕、翻译与本地化
 
@@ -71,6 +76,9 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [Stivio](https://stivio.ai/) — 图生视频：上传照片并用一句话描述动作，几分钟出 3–30 秒 MP4；网页上可右键图片生成，也提供远程 MCP 给 Claude、Cursor 调用。
 - [AI Rap Video](https://airapvideo.us/) — 用照片和自己的歌词生成说唱短片：可选男声、女声或自动人声，并对口型，时长 8、12 或 15 秒，按包付费。
 - [iArt](https://www.iart.ai/) — 用文字或现成素材生成动态图形：Logo 动画、动态文字和讲解片。改动用自然语言说，导出 MP4，也提供远程 MCP 给 Claude Code、Codex 调用。
+- [青虎 AI](https://www.iqinghu.com/) — 电商生图和商品视频工具，支持图片转视频、换背景和 AI 模特。
+- [pixpix](https://www.pixpix.com/zh-CN) — 电商商品图和爆款短视频生成，上传商品图即可出主图、场景图和短视频。
+- [DeepSeen](https://deepseen.ai/) — 面向跨境卖家的图片和视频内容生产线。
 
 ## 短剧 / 漫剧 / 影视工业化生产
 
@@ -86,20 +94,26 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [BigBanana-AI-Director](https://github.com/shuyu-labs/BigBanana-AI-Director) `2,485` — 工业级 AI 短剧 / 漫剧导演台：用 Script-to-Asset-to-Keyframe 替代抽卡式生成，一句话到成片，控制角色一致、场景连续与镜头运动。
 - [ai_story](https://github.com/xhongc/ai_story) `2,136` — AI 视频 / 动漫 / 短剧 / 漫剧自动生成工具，把故事文本走完分镜到成片的自动化链路。
 - [VideoClaw](https://github.com/HITsz-TMG/VideoClaw) `1,929` — 哈工大（深圳）开源 AI 导演：一句话或梗概走完剧本、角色场景、分镜、参考图、视频生成和后期，支持短剧续写、解说短视频和数字人口播。
+- [director_ai](https://github.com/freestylefly/director_ai) `1,848` — 手机上的 AI 漫剧应用：一键生成剧本、分镜并合成视频。
 - [ai-fusion-video](https://github.com/Stonewuu/ai-fusion-video) `1,829` — 融光：基于 Agent + AgentScope 2.0 的短剧 / 漫剧 / 视频全流程平台，Java 后端，从创作到成片编排。
 - [LingGuo-Drama](https://github.com/LingGuoAI/LingGuo-Drama) `1,694` — 灵果短剧 AI：一句话生成短剧或漫剧，从剧本到成片全自动，一站式短剧 / 漫剧生产平台。
 - [ai-moive-studio](https://github.com/869413421/ai-moive-studio) `1,675` — AICON：自然语言 + 无限画布驱动的影视工作流 Agent，覆盖剧本拆解、分镜、素材、合成与分发，把文本/图/视频节点串成可编辑产线。
 - [lumenx](https://github.com/alibaba/lumenx) `1,514` — 阿里 LumenX Studio：小说到动态视频的短漫剧一站式生产，打通剧本分析、角色定制、分镜绘制到视频合成。
 - [reveric](https://github.com/looplj/reveric) `1,074` — 本地桌面工作台，把 AI 小说和短剧放在同一套创作流程里。
 - [director](https://github.com/s1dashu/director) `892` — 多模式成片导演流程：调研、剧本、视觉开发、镜头设计、生成和交付。
+- [Nomi](https://github.com/aqm857886159/Nomi) `673` — 开源 AI 视频工作台：接入云端模型或本机 ComfyUI，让 Claude Code、Codex、Cursor 经 MCP 做分镜和导演。
 - [CineGen-ShortDrama](https://github.com/UllrAI/CineGen-ShortDrama) `586` — 开源 AI 导演系统：覆盖漫剧、动漫、短剧、解说漫与动态漫生成，从脚本到动画成片。
 - [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) `480` — 本地短片工作台：对话生成素材，在画布上整理并改画面，再排进时间线导出 MP4，项目留在本机。
 - [dramaxis](https://github.com/Agions/dramaxis) `467` — 剧枢：剧工 Fablr 的后继，多智能体导演、多轨时间线和剪映草稿，本地优先。
 - [openOii](https://github.com/Xeron2000/openOii) `414` — KomaSlate：本地优先的开源 AI 分镜工作台，可重拍单镜、对比版本，并导出 FCPXML。
+- [Toonflow-web](https://github.com/HBAI-Ltd/Toonflow-web) `413` — Toonflow 短剧桌面端依赖的 Web 前端。
 - [workrally](https://github.com/Tencent/workrally) `214` — 腾讯开源、面向 AI Agent 的 AIGC 漫剧全流程工具集，把漫剧创作各阶段交给 Agent 调用。
 - [fablr](https://github.com/Agions/fablr) `159` — 剧工 Fablr 已停更，代码并入后继项目 Dramaxis（剧枢）。
+- [Vibefilming](https://github.com/wangzai-double-milk/Vibefilming) `152` — 开源 AI 导演：一句话走完短片的分镜、拍摄、审片、重拍和交付。
 - [openframe](https://github.com/murongg/openframe) `141` — 开源免费 AI 漫剧工作台：剧本到角色/场景、分镜、成片，导出 FCPXML / EDL，支持 Web 与桌面端。
 - [comfyui-auto-drama](https://github.com/qiukaihui/comfyui-auto-drama) `82` — 用 ComfyUI 和 MiniMax H3 串起来的短剧流水线：剧本、参考资产、批量生成和合成。
+- [2026年风口项目：AI漫剧怎么做？](https://juejin.cn/post/7594722586732789766) — 掘金上的 AI 漫剧入门教程，按步骤说明怎么做。
+- [我用AI做了一个48秒的真人精品漫剧](https://juejin.cn/post/7623609603088367631) — 用 AI 做出 48 秒真人漫剧的实操记录。
 
 ## 导演台与预演
 
@@ -113,12 +127,16 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 ## 一键短视频与批量成片
 
 - [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) `146,243` — 按主题或关键词走大模型 + 自动化工作流，一键生成高清短视频，是目前最常见的开源批量短视频引擎之一。
+- [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) `99,004` — 用一张照片做实时换脸，也可一键导出换脸视频。
 - [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) `84,087` — 开源智能体影视制作系统：12 条产线、100+ 工具、700+ skill / 制片知识，把编程助手变成完整片场。
+- [MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2) `32,627` — 自动生成视频并上传，把在线内容变现收成可重复流程。
 - [hypit](https://github.com/hypit-ai/hypit) `31,797` — 开源爆款视频复刻：Agent 按参考片重建镜头、节奏、字幕和特效，可换人脸、台词和 B-roll，一条命令批量出变体，并在 Studio 里改时间线。
+- [facefusion](https://github.com/facefusion/facefusion) `30,863` — 换脸平台，可处理图片和视频中的人脸。
 - [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) `30,593` — AI 全自动短视频引擎，把选题到成片做成可调度的自动化流水线。
 - [OpenFilm](https://github.com/openfilm/openfilm) `9,713` — 开源 AI 视频 Agent（MIT）：编程 Agent 把片子写成 HTML，本地 Studio 在同一条时间线上改画面和剪辑，再渲染成 MP4。
 - [ShortGPT](https://github.com/RayVentura/ShortGPT) `8,216` — 面向 YouTube Shorts 和 TikTok 的实验性自动化框架：脚本、配音、素材和字幕串成可批量出片的短视频流水线。
 - [short-video-factory](https://github.com/YILS-LIN/short-video-factory) `6,317` — 跨平台桌面批量剪辑：一键做产品营销与泛内容短视频，AI 自动切片拼装，面向高颜值本地出片。
+- [video-autopilot-kit](https://github.com/Hao0321/video-autopilot-kit) `2,376` — YouTube 和短视频自动化框架：用 CapCut JSON 和 FFmpeg 按问卷拼成片。
 - [video-podcast-maker](https://github.com/Agents365-ai/video-podcast-maker) `1,735` — 给编程 Agent 用的「主题→4K 解说视频」流水线：本地 / Azure TTS、清单式素材引擎、Remotion 合成，可发 B 站 / YouTube / 小红书 / 抖音 / 视频号。
 - [Video-Materials-AutoGEN-Workstation](https://github.com/Norsico/Video-Materials-AutoGEN-Workstation) `1,616` — 短视频生成工作站：文案、TTS 批量配音、图片素材、ASR 字幕和项目卡片放在同一套本地流程里，按期管理成片。
 - [ClipForge](https://github.com/xixihhhh/clipforge) `1,470` — 一张商品图生成带货短视频：提炼卖点、写脚本、配画面、配音和字幕，可本地部署。
@@ -126,10 +144,13 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [ai-shortVideo-pipeline](https://github.com/myccarl/ai-shortVideo-pipeline) `871` — 端到端短视频产线：FastAPI 编排 + Spring 网关，多模型容灾、熔断、计量与可观测；CLIP 一致性与音画同步自动补救做画质门禁。
 - [openstory](https://github.com/openstory-so/openstory) `730` — 开源 AI 视频序列平台，TanStack Start 构建，用序列/分镜方式组织生成与回放。
 - [ViralForge](https://github.com/fendouai/ViralForge) `561` — 开源短视频复刻工作室（Apache-2.0）：拆参考片的钩子和镜头结构，导出可编辑项目和带成本的变体脚本。
+- [Vidu-S1](https://github.com/shengshu-ai/Vidu-S1) `530` — Vidu 的实时可交互、可编辑、带空间关系的视频生成模型。
 - [video-ai-talking](https://github.com/yizhi-chengzi/video-ai-talking) `522` — 真人口播合成：上传出镜视频并写好字幕，在浏览器里完成本机配音和对口型，导出竖屏 MP4，密钥留在本地。
 - [flowboard](https://github.com/crisng95/flowboard) `510` — 开源无限画布做 AI 产品视频：节点拖模型、产品、场景、成片，本地运行，Google Flow + Claude CLI 自动写提示词。
 - [mulmocast-cli](https://github.com/receptron/mulmocast-cli) `482` — MulmoCast：用 MulmoScript 把叙事编成视频、播客、幻灯片、漫画和 PDF，给人和大模型共用的多模态演示工具。
 - [OpenReels](https://github.com/tsensei/OpenReels) `252` — 把选题做成可发的短视频：调研、脚本、配音、画面、音乐和字幕一条命令走完。
+- [Pilipili-AutoVideo](https://github.com/OpenDemon/Pilipili-AutoVideo) `212` — 可本地部署的全自动视频代理：一句话生成带字幕的成片。
+- [AI-generated-English-podcast-videos](https://github.com/liangdabiao/AI-generated-English-podcast-videos) `190` — 一键生成英文教育短视频：双人对话、语音讲解和单词配图，可直接下载发抖音。
 - [ai-video-agent](https://github.com/xuanyuanzhifeng/ai-video-agent) `167` — 用 AI 生成图片轮播视频和 HTML 动画视频，适合轻量讲解 / 演示向短片。
 - [youmedhub](https://github.com/kociii/youmedhub) `125` — 基于 AI 的视频分析与剪辑工具，把理解画面和动手剪辑放在同一工作流里。
 - [ai-video-workflow](https://github.com/toki-plus/ai-video-workflow) `114` — 全自动 AIGC 短视频：LibLib 文生图、即梦图生视频 / 文生音乐、豆包写提示词，PyQt5 一键串起来。
@@ -146,6 +167,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [FunClip](https://github.com/modelscope/FunClip) `6,649` — FunASR 转写 + 字幕 + LLM 辅助切片，本地 Gradio 界面，适合在本机完成识别、打轴和粗剪。
 - [FireRed-OpenStoryline](https://github.com/FireRedTeam/FireRed-OpenStoryline) `3,761` — 对话式视频剪辑 Agent：用自然语言找素材、写旁白并编排成片，把手工剪辑收成可审的意图导演。
 - [chengfeng-videocut-skills](https://github.com/Agentchengfeng/chengfeng-videocut-skills) `3,284` — 用 Claude Code Skills 驱动的视频剪辑 Agent，把粗剪、切片等步骤交给技能而不是手工时间线。
+- [video-analyzer](https://github.com/byjlw/video-analyzer) `1,625` — 用大模型、计算机视觉和语音识别分析视频。
 - [JJYB_AI_VideoAutoCut](https://github.com/jianjieyiban/JJYB_AI_VideoAutoCut) `1,286` — JJYB 智剪：自动剪辑 + AI 解说，支持离线 TTS、原声/原创解说、混剪与配音。
 - [clips-studio](https://github.com/ColinGPT9/clips-studio) `753` — 本机 Opus Clip 替代：多模态找片、说话人跟踪、可编辑字幕、对话改时间线；不上传、无订阅、无水印。
 - [artbyjazi/autoclip](https://github.com/artbyjazi/autoclip) `598` — 本地优先切片：长视频进、带字幕且跟踪说话人的 9:16 片段出；Whisper + Ollama 可全离线，也可接自己的 API Key。
@@ -163,9 +185,11 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 ## 时间线剪辑器、无损切割与草稿导出
 
 - [OpenCut](https://github.com/OpenCut-app/OpenCut) `99,552` — 开源 CapCut 替代：在本地时间线上剪视频。
+- [hyperframes](https://github.com/heygen-com/hyperframes) `92,163` — 开源 AI 视频编辑器：用自己的素材剪，或让 Claude Code、Codex 和 Studio 用 HTML 重制一条片子。
 - [lossless-cut](https://github.com/mifi/lossless-cut) `46,518` — 无损音视频剪切瑞士军刀：按关键帧快切、合并不重编码，适合粗切素材、拆集与导出再精剪。
 - [video-use](https://github.com/browser-use/video-use) `31,716` — 用编程 Agent 剪视频：把原始素材交给 Claude Code 一类助手，编排并导出成片。
 - [shotcut](https://github.com/mltframework/shotcut) `15,823` — 跨平台开源时间线剪辑器（Qt / GPLv3），本地多轨剪辑、转场与导出，不绑云端。
+- [palmier-pro](https://github.com/palmier-io/palmier-pro) `14,819` — 面向 AI 的 macOS 视频编辑器。
 - [openreel-video](https://github.com/Augani/openreel-video) `6,600` — 浏览器里的开源 CapCut 替代：无需安装、不上传云、无水印，在网页里完成专业向剪辑。
 - [pyJianYingDraft](https://github.com/GuanYixuan/pyJianYingDraft) `5,065` — 用 Python 生成并导出剪映草稿，把自动剪辑 / 混剪流水线接到剪映时间线；CapCut 版在 pyCapCut 推进。
 - [editor](https://github.com/diffusionstudio/editor) `3,598` — 面向 Agent 的开源剪辑器：剪辑操作落成代码，代码再渲染成视频，适合程序化改时间线。
@@ -176,6 +200,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [DaVinci-AutoEdit-Agent](https://github.com/liuluhaixiu/DaVinci-AutoEdit-Agent) `533` — 达芬奇 MCP 自动粗剪 Skill：让 Agent 第一次就能在 DaVinci 里跑通自媒体向自动剪辑。
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) `403` — 本地优先的 TypeScript CLI 与 MCP：编程 Agent 从可编辑的 plan.json 时间线合成、剪辑并导出视频，MIT。
 - [kinocut](https://github.com/KyaniteLabs/kinocut) `289` — 给 Agent 用的带护栏视频剪辑 MCP：FFmpeg、Hyperframes、再利用工具，以及 Python 客户端和 CLI，本地免费。
+- [timeline-studio](https://github.com/chatman-media/timeline-studio) `245` — 带 AI 能力的时间线视频编辑器。
 - [cut-director](https://github.com/Fangx-AI/cut-director) `184` — 口播剪辑 Skill：给 ChatCut 用，附可复用的动效提示。
 - [ai-agent-video-editor](https://github.com/pifferologo/ai-agent-video-editor) `157` — 对话式剪辑 CLI：ElevenLabs Scribe 做词级转写，Agent 读打包稿写 EDL，再用 FFmpeg 渲染并自检切点。
 - [video-editor-ai-agent](https://github.com/Don-Uwe/video-editor-ai-agent) `140` — 素材加创意简报的 Agent 剪辑流水线：导演、精剪、渲染和审片分角色跑，CLI 为主，附实验性时间线 Studio。
@@ -218,6 +243,9 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 
 - [Fay](https://github.com/xszyou/Fay) `13,662` — Fay：把 2.5D/3D/移动/PC/网页数字人或 OpenAI 兼容 / DeepSeek 大模型接到真实业务系统的 Agent 框架。
 - [LiveTalking](https://github.com/lipku/LiveTalking) `11,447` — 实时交互数字人：流式音视频驱动口型和形象，适合对话和直播出镜。
+- [InfiniteTalk](https://github.com/MeiGen-AI/InfiniteTalk) `8,488` — 不限时长的说话视频生成，支持图生视频和视频生视频。
+- [aigcpanel](https://github.com/modstart-lib/aigcpanel) `5,844` — 本地数字人系统：视频合成、声音合成和声音克隆，并管理本地模型。
+- [opentalking](https://github.com/datascale-ai/opentalking) `3,429` — 可私有部署的开源数字人框架，支持实时对话，模型可插拔。
 - [VideoAgent](https://github.com/HKUDS/VideoAgent) `2,173` — EMNLP 2026 VideoAgent：视频理解、剪辑与重制一体的 Agent 框架，一条链路做看懂、剪开、再生成。
 
 ## 模型网关
@@ -236,6 +264,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [seedance2-skill](https://github.com/dexhunter/seedance2-skill) `4,597` — 给 Seedance 2.0 写视频提示词的 Skill，把镜头意图收成模型能直接用的生成提示。
 - [manju-laoli-skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) `3,370` — 漫剧老李：短剧和漫剧导演 Skill 套装，覆盖剧本、资产、分镜、打戏和质检，提示词可投喂 Seedance 或 MiniMax H3。
 - [awesome-short-drama-skills](https://github.com/UnderleveledBuilder/awesome-short-drama-skills) `2,947` — AI 短剧 / 漫剧 Agent Skill 精选：剧本、改编、分镜，以及 Seedance、可灵、MiniMax 等模型的视频提示词，给 Claude Code、Codex、千问、豆包和 OpenClaw 用。
+- [ZeroLu/awesome-seedance](https://github.com/ZeroLu/awesome-seedance) `2,888` — Seedance 2.0 提示词和资料合集，覆盖电影、动漫、UGC 和社媒成片。
 - [awesome-seedance](https://github.com/LearnPrompt/awesome-seedance) `2,679` — Seedance 2.5 / 2.0 提示词和可安装视频 Skill，案例回溯到原帖，并从 goodcase.ai 每日同步。
 - [awesome-seedance-2-prompts](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts) `2,262` — 2000+ 精选 Seedance 2.0 视频提示词：电影、动漫、UGC、广告、梗图；含 API、角色一致性与进阶工作流。
 - [short-drama](https://github.com/0xsline/short-drama) `1,691` — 短剧剧本 Skill：从选题、分集写到自检、合规和出海改编。
@@ -248,14 +277,18 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [chaojifeng-video-design](https://github.com/mileson/chaojifeng-video-design) `565` — 给 Agent 的视频设计 Skill：主线、分镜、声画节奏、制作和验收。
 - [XiaoLuo-AI-Drama-Skill](https://github.com/zhurui0523/XiaoLuo-AI-Drama-Skill) `534` — 小洛 AI 短剧 Skill。
 - [marketplace](https://github.com/aiskillstore/marketplace) `505` — 面向 Claude / Codex / Claude Code 的技能市场：安全审计、一键安装、质量核验后再上架。
+- [agnes-ai-generation-skill](https://github.com/Yacey/agnes-ai-generation-skill) `433` — 调用 Agnes AI 文本、图像和视频生成接口的 Agent Skill。
+- [seedance-prompt](https://github.com/zhouwei713/seedance-prompt) `346` — 给 Seedance 和文生视频模型写写实提示词的 Hermes Skill。
 - [director-skills](https://github.com/kangarooking/director-skills) `315` — 给 Claude Code / Codex 的导演 Skill 套装：把创意、剧本、分镜和成片收成可执行流程，覆盖宣传片、文旅、打戏和表演。
 - [short-drama-production](https://github.com/suihe1/short-drama-production) `207` — 短剧生产 Skill：导演和分镜、MiniMax H3、声音资产、粗剪和质检。
 - [juben](https://github.com/VanGong1999/juben) `194` — 短剧策划和写作平台：多个 Agent 协作出大纲、人物小传和剧本提示词。
 - [video-shotcraft-dsh](https://github.com/kingselyjoe/video-shotcraft-dsh) `185` — video-shotcraft 的 DeepSeek Harness 版：用镜头配方卡和 Remotion 模板做产品视频。
 - [video-skills-toolkit](https://github.com/bozhouDev/video-skills-toolkit) `170` — Remotion 用的视频 Skill：口播、素描故事，以及音频转字幕。
 - [ecom-video-seedance-prompt](https://github.com/liangdabiao/ecom-video-seedance-prompt) `139` — 带货视频复刻 Skill：用视觉模型把爆款拆成镜头卡，再写成可直接粘贴进即梦 Seedance 的提示词，支持忠实复刻、自然流和付费流。
+- [jimeng-mcp-server](https://github.com/wwwzhouhui/jimeng-mcp-server) `88` — 即梦的 MCP 服务：让 Agent 调用文生图、多图合成，以及文生视频和图生视频。
 - [dsh-directorx](https://github.com/LaplaceYoung/dsh-directorx) `52` — DeepSeek Harness 插件：视频、图像和音频 Skill，并可配置视觉和视频模型。
 - [Generative-Media-Skills](https://github.com/SamurAIGPT/Generative-Media-Skills) `52` — 给 Claude Code / Cursor / Gemini CLI 用的多模态生成 Skills，经 muapi.ai 出图、视频和音频。
+- [aliang-skills](https://github.com/aliang2052/aliang-skills) `31` — 一句话走完的 AIGC Skills 合集，其中包含短剧成片、配音和多人播客。
 - [Speclip 短剧解说 Skill](https://skillsmp.com/creators/linyqh/speclip-skills/short-drama-video-drama-explainer) — SkillsMP 上的 drama-explainer：解说配音穿插原片高张力片段，产出可剪脚本、配音、分镜和短剧解说成片。
 
 ## 手绘讲解与白板动画
@@ -272,6 +305,8 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) `36,733` — 可自托管的开源图像 / 视频生成工作室：600+ 模型（Flux、Midjourney、Kling、Sora、Veo 等），无内容过滤，MIT。
 - [InvokeAI](https://github.com/invoke-ai/InvokeAI) `29,185` — 图像和视频生成工作室，用扩散模型做视觉创作。
 - [infinite-canvas](https://github.com/basketikun/infinite-canvas) `10,757` — 开源无限画布：生图、参考图编辑、生视频、Agent 助手、画布编排、提示词库与素材管理，兼容 OpenAI 及各类 2api 渠道。
+- [HeliosGen](https://github.com/SegFault42/HeliosGen) `3,452` — 自托管的生成式 AI 桌面端，用来替代 Higgsfield、OpenArt、Freepik 一类的图像和视频生成站。
+- [Vibe-Workflow](https://github.com/SamurAIGPT/Vibe-Workflow) `650` — 节点式生成工作流，把图像和视频模型串成可自托管的流水线。
 - [TwitCanva](https://github.com/SankaiAI/TwitCanva-Video-Workflow) `296` — 无限画布：节点式工作流，可接 Gemini、Veo 和 LangGraph Agent。
 - [AIGCCanvasFlow](https://github.com/MaLunan/AIGCCanvasFlow) `130` — Vue 3 + VueFlow 的 AIGC 无限画布，接近可灵 / libTv 的节点编辑器，可挂分镜与剪辑节点。
 - [DeepSeek-Harness-Video-Director](https://github.com/chiphoton/DeepSeek-Harness-Video-Director) `72` — DeepSeek Harness 的节点式视频导演：把剧本、提示词、图像、音频和视频串成画布，可接 ComfyUI、Ollama 和 MiniMax H3。
@@ -281,35 +316,52 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 ## 语音、配音与转写
 
 - [VoiceStudio](https://github.com/debpalash/VoiceStudio) `119,864` — 本地 ElevenLabs 替代：克隆、音色设计、视频配音、听写、转写与有声书，宣称覆盖 646 种语言。
+- [VideoLingo](https://github.com/Huanshere/VideoLingo) `19,424` — 一键完成视频字幕切分、翻译、对齐和配音。
 - [pipecat](https://github.com/pipecat-ai/pipecat) `17,502` — 开源实时语音和多模态 Agent 框架，由 Daily 维护。
 - [VideoCaptioner](https://github.com/WEIFENG2333/VideoCaptioner) `16,650` — 卡卡字幕助手：语音识别、字幕断句与校正、翻译、烧录一条链，提供 CLI 和桌面界面，也可交给 Claude Code Skill。
 - [agents](https://github.com/livekit/agents) `15,398` — LiveKit 实时语音 / 视频 AI Agent 框架，用来搭可通话、可看视频的实时智能体。
+- [KrillinAI](https://github.com/krillinai/KrillinAI) `14,580` — 开源视频翻译和配音工作台，覆盖 120 多种语言，可下载、转写并配音。
+- [video-subtitle-remover](https://github.com/YaoFANGUK/video-subtitle-remover) `13,956` — 本地去掉图片和视频上的硬字幕、文字水印，不调用第三方 API。
 - [ten-framework](https://github.com/TEN-framework/ten-framework) `11,249` — 开源对话式语音 AI Agent 框架，面向实时多轮语音交互与工具调用。
+- [YouDub-webui](https://github.com/liuzhao1225/YouDub-webui) `5,908` — YouTube 和 B 站视频的本地化配音：语音识别、字幕翻译、声音克隆和混音。
 - [openai-agents-js](https://github.com/openai/openai-agents-js) `4,039` — OpenAI Agents JS/TS SDK：轻量多 Agent 与语音工作流，提供商无关，可接 OpenAI 及其他 API。
+- [AI-Video-Transcriber](https://github.com/wendy7756/AI-Video-Transcriber) `3,450` — 把视频和播客转写成文字并做摘要，支持多平台和多语言。
+- [flycut-caption](https://github.com/x007xyz/flycut-caption) `1,785` — 带语音识别的视频字幕编辑组件，可在画面上改字幕。
 - [violin](https://github.com/shang-zhu/violin) `1,090` — 开源视频翻译 Skill。
+- [xiaohu-video-translate](https://github.com/xiaohuailabs/xiaohu-video-translate) `673` — 把外语视频配上中文字幕：本地下载、转写、翻译、润色和烧录。
+- [ai-subtitles](https://github.com/Nutlope/ai-subtitles) `481` — 用 AI 给视频生成字幕。
 - [Drama3-Studio](https://github.com/nkxx188/Drama3-Studio) `304` — 第三方本地配音台（MIT）：在 Windows 上跑 Fish Audio Drama 3，做语音生成、声线克隆、多人对话和录音修改。
+- [video-to-subtitle-summary-skill](https://github.com/imlewc/video-to-subtitle-summary-skill) `272` — 把抖音、小红书、B 站等短视频转成字幕并做 AI 总结，可本地 Whisper 转写。
 - [browser-whisper](https://github.com/tanpreetjolly/browser-whisper) `237` — 浏览器里的本地语音转写：WebGPU 跑 Whisper、Moonshine 和 Parakeet，音视频不出本机。
 - [ComfyUI-Drama3](https://github.com/PedroMarinhoDev/ComfyUI-Drama3) `196` — ComfyUI 里的 Fish Audio 配音节点：克隆声线、生成对白，并带语音识别。
+- [video-Ai-note](https://github.com/Jehuge/video-Ai-note) `128` — 本地提取视频音频、转写，并用大模型生成结构化笔记，也可下载 B 站视频。
 
 ## 下载与后处理
 
 - [VidBee](https://github.com/nexmoe/VidBee) `11,227` — YouTube / TikTok / B 站等 1000+ 站点下载或导入本地片，本机做可检索转写，再用自选模型摘要、翻译、问答。
+- [backgroundremover](https://github.com/nadermx/backgroundremover) `8,198` — 用命令行去掉图片和视频背景。
 - [mediabunny](https://github.com/Vanilagy/mediabunny) `7,571` — 纯 TypeScript 的浏览器媒体工具包：读写并转换 MP4、WebM、MP3、HLS 等，走 WebCodecs，可当网页里的 FFmpeg。
 - [remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks) `6,574` — 去掉图像 / 视频上可见与隐式 AI 水印及来源元数据：SynthID、C2PA、EXIF / IPTC / XMP 等，Python 库 + CLI。
+- [ytb2bili](https://github.com/difyz9/ytb2bili) `1,627` — 从 YouTube 等平台下载视频，并自动处理成可发布的成片。
 - [video-analyse](https://github.com/ta867070117/video-analyse) `659` — 短视频解析接口：覆盖抖音、快手、小红书、微博等平台的去水印解析，给下载和二次加工接 API。
 - [turbores](https://github.com/Vanilagy/turbores) `215` — 浏览器里的 WASM Apple ProRes 解码器：支持 422 / 4444 各档，可和 Mediabunny、WebCodecs 一起用。
+- [video-parser](https://github.com/wwwzhouhui/video-parser) `204` — 解析并下载抖音、B 站、小红书、快手等平台的无水印视频，再用视觉模型提取内容。
 
 ## 精选清单与免费 AI 资源
 
 - [no-cost-ai](https://github.com/zebbern/no-cost-ai) `2,458` — 80+ 免费聊天 / 图像 / 视频 / 语音与 API 清单，用来找零成本可用的模型入口。
 - [awesome-generative-ai-apps](https://github.com/Anil-matcha/awesome-generative-ai-apps) `839` — 50+ 可克隆部署的开源生成式 AI 应用：生图、视频、虚拟试衣、SaaS 模板与平台对接，模板支持 Vercel 一键部署。
+- [awesome-text-to-video](https://github.com/jianzhnie/awesome-text-to-video) `758` — 文生视频论文与资料综述。
+- [lanshu-awesome-ai-video-kit](https://github.com/cclank/lanshu-awesome-ai-video-kit) `469` — 企业 AI 视频工具包：提示词、模型、Claude Skill 和方法论。
 - [awesome-ai-video-models](https://github.com/Anil-matcha/awesome-ai-video-models) `220` — 持续更新的 AI 视频模型对比：哪个模型、走哪家 API、什么价格、多快，方便选型而不是只看 Demo。
 - [ai-creator-academy](https://github.com/Anil-matcha/ai-creator-academy) `36` — 面向创作者和代理商的免费生成式 AI 课程：图像、视频、音频怎么做成可交付内容。
 
 ## 多平台分发
 
 - [xiaobei](https://github.com/TeamWiseFlow/xiaobei) `8,761` — 小贝：中小商家的自媒体获客智能体，能生成短视频并发到视频号、抖音、小红书、快手和 TikTok。
+- [creatorhub](https://github.com/3441293738/creatorhub) `4,269` — 多平台内容监控、采集和搬运，覆盖抖音、小红书、快手、视频号、TikTok、B 站和 YouTube。
 - [MatrixMedia](https://github.com/hanliang97/MatrixMedia) `1,809` — 矩媒：Electron + CLI 的自媒体矩阵发布工具，把本地视频批量发到抖音、快手、小红书、视频号、头条等平台。
+- [video-mover](https://github.com/toki-plus/video-mover) `646` — 短视频搬运：自动下载、去重、生成标题和标签，再上传到视频号、抖音、小红书或 TikTok。
 
 ## 照片套爆款模板
 
