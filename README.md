@@ -38,6 +38,9 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [OpenShorts.io](https://openshorts.io/) — 长视频切成带逐字字幕的竖屏短片：按句子找高光、竖屏跟脸，也可自托管，并提供 API 和 MCP。
 - [Sisyphos](https://www.getsisyphos.com/) — Mac 上的素材筛选：在本机看完每帧，挑出值得留的片段并写明理由，可推进达芬奇，或导出 FCPXML 和 EDL。
 
+### 分镜与预演
+- [Shotline](https://naicongh.gumroad.com/l/shotline) — 离线浏览器分镜规划工具：把创意简报整理成带时长的镜头表，锁定角色、服装与道具，并导出 JSON、CSV 或 Markdown 提示词。
+
 ### 画布与节点工作流
 
 - [LibTV](https://www.liblib.tv/) — 哩布 LibTV：无限画布和节点工作流，把剧本、分镜、镜头和剪辑放在同一项目里，可调可灵、Wan、Seedance、MiniMax 等模型，也能把 Skill 交给 Agent。
