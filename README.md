@@ -2,7 +2,7 @@
 
 > **承接 AI 漫剧相关应用开发，有需要请加 QQ：`6421664`**
 
-AI 视频生产资源索引。收录产品与官网、短剧 / 漫剧产线、导演台与预演、一键短视频、高光切片与混剪、时间线剪辑器、字幕与本地化、多平台分发、照片套爆款模板、ComfyUI × MiniMax H3、Agent 框架与 Skills、手绘讲解与白板动画、模型网关、画布工作台、语音、配音与转写，以及云厂商智剪 / 高光 API。
+AI 视频生产资源索引。收录产品与官网、短剧 / 漫剧产线、小说写作、导演台与预演、一键短视频、高光切片与混剪、时间线剪辑器、字幕与本地化、多平台分发、照片套爆款模板、ComfyUI × MiniMax H3、Agent 框架与 Skills、手绘讲解与白板动画、模型网关、画布工作台、语音、配音与转写，以及云厂商智剪 / 高光 API。
 
 GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同一子类里按知名度排列。
 
@@ -40,6 +40,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 
 ### 画布与节点工作流
 
+- [MiniMax Design](https://design.minimax.cn/) — MiniMax 创作台：Agent 拆剧本、分镜、画面、配音和剪辑，带画布、3D 导演台和 H3 生成，也可接 ComfyUI。
 - [LibTV](https://www.liblib.tv/) — 哩布 LibTV：无限画布和节点工作流，把剧本、分镜、镜头和剪辑放在同一项目里，可调可灵、Wan、Seedance、MiniMax 等模型，也能把 Skill 交给 Agent。
 - [RunningHub](https://www.runninghub.cn/) — RunningHub：ComfyUI 云端和无限画布，用来跑短剧、H3 和 Agent 工作流。
 - [新片场 Shotlab](https://aigc.xinpianchang.com/) — 新片场 Shotlab：节点式无限画布，把图片、视频、音乐、分镜和剪辑串在一起，支持文生视频、参考生视频和首尾帧。
@@ -114,6 +115,10 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [comfyui-auto-drama](https://github.com/qiukaihui/comfyui-auto-drama) `82` — 用 ComfyUI 和 MiniMax H3 串起来的短剧流水线：剧本、参考资产、批量生成和合成。
 - [2026年风口项目：AI漫剧怎么做？](https://juejin.cn/post/7594722586732789766) — 掘金上的 AI 漫剧入门教程，按步骤说明怎么做。
 - [我用AI做了一个48秒的真人精品漫剧](https://juejin.cn/post/7623609603088367631) — 用 AI 做出 48 秒真人漫剧的实操记录。
+
+## 小说写作
+
+- [dramatica-flow](https://github.com/ydsgangge-ux/dramatica-flow) `191` — 按 Dramatica 理论写小说的 Agent 引擎：5 层写作管线，管因果链、多线叙事和伏笔。
 
 ## 导演台与预演
 
@@ -238,6 +243,8 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [minimax-h3-opencode-skills](https://github.com/unknowlei/minimax-h3-opencode-skills) `140` — OpenCode 用 H3 技能包：导演、路由、多镜规划、提示词生成与成片复审。
 - [reference-video-director](https://github.com/sgyno09-source/reference-video-director) `139` — 参考视频导演：以参考片约束 H3 / 参考视频向生成，对齐运动、节奏与镜头语言。
 - [minimax-h3-video-skill](https://github.com/madersasuke/minimax-h3-video-skill) `12` — 风格参考驱动的本地 H3 Skills：PV、MAD、动效、字效、BGM 同步，经 ComfyUI 出片。
+- [minimax-desgin-plugin](https://github.com/MiniMax-AI/minimax-desgin-plugin) `11` — MiniMax Design 的 ComfyUI 插件源码：工作流界面和 Python 推理后端，可在本地跑 H3。
+- [MiniMax Design Plugin 说明](https://www.jxxy.net/ai/articles/minimax-design-plugin-comfyui-local-inference-open-source/) — 觉醒 AI 对这份插件的说明：前端工作流和 H3 本地推理代码已按 GPL-3.0 公开。
 
 ## Agent 框架、数字人与运行时
 
@@ -275,6 +282,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [short-drama-factory](https://github.com/lixiaoxiao9888-create/short-drama-factory) `713` — 短剧剧本引擎：一句创意或一部网文生成多集剧本，带付费点设计，只做到剧本、不生成视频。
 - [video-recap-skills](https://github.com/zenstory-ai/video-recap-skills) `661` — 视频解说 Skill：自动切镜头、看画面写解说、配音合成，并可导出剪映草稿。
 - [chaojifeng-video-design](https://github.com/mileson/chaojifeng-video-design) `565` — 给 Agent 的视频设计 Skill：主线、分镜、声画节奏、制作和验收。
+- [jianying-editor-skill](https://github.com/isYangs/jianying-editor-skill) `560` — 剪映自动化 Skill：用自然语言写文案、配音、加字幕、选音乐、上特效并导出。
 - [XiaoLuo-AI-Drama-Skill](https://github.com/zhurui0523/XiaoLuo-AI-Drama-Skill) `534` — 小洛 AI 短剧 Skill。
 - [marketplace](https://github.com/aiskillstore/marketplace) `505` — 面向 Claude / Codex / Claude Code 的技能市场：安全审计、一键安装、质量核验后再上架。
 - [agnes-ai-generation-skill](https://github.com/Yacey/agnes-ai-generation-skill) `433` — 调用 Agnes AI 文本、图像和视频生成接口的 Agent Skill。
