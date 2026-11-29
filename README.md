@@ -72,10 +72,6 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [AI Rap Video](https://airapvideo.us/) — 用照片和自己的歌词生成说唱短片：可选男声、女声或自动人声，并对口型，时长 8、12 或 15 秒，按包付费。
 - [iArt](https://www.iart.ai/) — 用文字或现成素材生成动态图形：Logo 动画、动态文字和讲解片。改动用自然语言说，导出 MP4，也提供远程 MCP 给 Claude Code、Codex 调用。
 
-### 其他
-
-- [Mastra UI Dojo](https://ui-dojo.mastra.ai/) — Mastra UI Dojo：官方 UI 框架 Showcase，演示 Agent 界面怎么用组件搭对话、工具与工作流。
-
 ## 短剧 / 漫剧 / 影视工业化生产
 
 - [Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) `23,153` — 开源一站式 AI 短剧桌面端：把小说、剧本转成动画短剧，集成 AI 编剧、智能分镜、角色与视频生成，Electron + Vue3 跨平台轻量部署，适合低成本批量出片。
@@ -220,13 +216,9 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 
 ## Agent 框架、数字人与运行时
 
-- [OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) `45,004` — 开源多智能体互动课堂：一键拉起沉浸式多 Agent 学习现场，而不是单模型问答。
 - [Fay](https://github.com/xszyou/Fay) `13,662` — Fay：把 2.5D/3D/移动/PC/网页数字人或 OpenAI 兼容 / DeepSeek 大模型接到真实业务系统的 Agent 框架。
 - [LiveTalking](https://github.com/lipku/LiveTalking) `11,447` — 实时交互数字人：流式音视频驱动口型和形象，适合对话和直播出镜。
-- [voltagent](https://github.com/VoltAgent/voltagent) `11,021` — 开源 TypeScript AI Agent 工程平台：在框架之上提供可观测、可编排的 Agent 工程化能力。
-- [open-multi-agent](https://github.com/open-multi-agent/open-multi-agent) `7,086` — 可自托管 TypeScript Agent 运行时：高风险动作先等不可篡改的审批，每次运行留下可离线逐字节核验的记录。
 - [VideoAgent](https://github.com/HKUDS/VideoAgent) `2,173` — EMNLP 2026 VideoAgent：视频理解、剪辑与重制一体的 Agent 框架，一条链路做看懂、剪开、再生成。
-- [agentdown](https://github.com/codexiaoke/agentdown) `18` — Vue 3 的 Agent-native Markdown UI runtime：markdown-it 解析 + pretext 排版 + AGUI 组件/事件，给 Tool / Team Mode 做前端。
 
 ## 模型网关
 
