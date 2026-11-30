@@ -287,6 +287,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [video-recap-skills](https://github.com/zenstory-ai/video-recap-skills) `661` — 视频解说 Skill：自动切镜头、看画面写解说、配音合成，并可导出剪映草稿。
 - [chaojifeng-video-design](https://github.com/mileson/chaojifeng-video-design) `568` — 给 Agent 的视频设计 Skill：主线、分镜、声画节奏、制作和验收。
 - [jianying-editor-skill](https://github.com/isYangs/jianying-editor-skill) `566` — 剪映自动化 Skill：用自然语言写文案、配音、加字幕、选音乐、上特效并导出。
+- [video-director](https://github.com/win4r/video-director) `562` — 给 Claude Code 的代码成片 Skill：用 HTML、Canvas 或 Remotion 逐帧渲染短片，并检查时间线和成片。
 - [XiaoLuo-AI-Drama-Skill](https://github.com/zhurui0523/XiaoLuo-AI-Drama-Skill) `536` — 小洛 AI 短剧 Skill。
 - [marketplace](https://github.com/aiskillstore/marketplace) `508` — 面向 Claude / Codex / Claude Code 的技能市场：安全审计、一键安装、质量核验后再上架。
 - [agnes-ai-generation-skill](https://github.com/Yacey/agnes-ai-generation-skill) `433` — 调用 Agnes AI 文本、图像和视频生成接口的 Agent Skill。
