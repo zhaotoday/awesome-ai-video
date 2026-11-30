@@ -96,7 +96,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [printfilm](https://github.com/yi1108/printfilm) `7,116` — AI 短视频和短剧创作平台：主题或剧本走到分镜、生图、生视频，再合成成片。
 - [ArcReel](https://github.com/ArcReel/ArcReel) `6,829` — 可自部署 AI 视频工作台：小说/剧本转角色、场景、道具、分镜、成片和剪映草稿，支持跨镜一致性、多模型供应商与费用追踪。
 - [LocalMiniDrama](https://github.com/xuanyustudio/LocalMiniDrama) `2,577` — 本地离线 AI 短剧 / 漫剧工具：故事→分镜→成片，数据不出本机；已接 Seedance 2，支持 AI 真人剧与漫剧工作流管理。
-- [BigBanana-AI-Director](https://github.com/shuyu-labs/BigBanana-AI-Director) `2,485` — 工业级 AI 短剧 / 漫剧导演台：用 Script-to-Asset-to-Keyframe 替代抽卡式生成，一句话到成片，控制角色一致、场景连续与镜头运动。
+- [BigBanana-AI-Director](https://github.com/shuyu-labs/BigBanana-AI-Director) `2,487` — 工业级 AI 短剧 / 漫剧导演台：用 Script-to-Asset-to-Keyframe 替代抽卡式生成，一句话到成片，控制角色一致、场景连续与镜头运动。
 - [ai_story](https://github.com/xhongc/ai_story) `2,136` — AI 视频 / 动漫 / 短剧 / 漫剧自动生成工具，把故事文本走完分镜到成片的自动化链路。
 - [VideoClaw](https://github.com/HITsz-TMG/VideoClaw) `1,929` — 哈工大（深圳）开源 AI 导演：一句话或梗概走完剧本、角色场景、分镜、参考图、视频生成和后期，支持短剧续写、解说短视频和数字人口播。
 - [director_ai](https://github.com/freestylefly/director_ai) `1,848` — 手机上的 AI 漫剧应用：一键生成剧本、分镜并合成视频。
