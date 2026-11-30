@@ -197,6 +197,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [hyperframes](https://github.com/heygen-com/hyperframes) `92,890` — 开源 AI 视频编辑器：用自己的素材剪，或让 Claude Code、Codex 和 Studio 用 HTML 重制一条片子。
 - [lossless-cut](https://github.com/mifi/lossless-cut) `46,544` — 无损音视频剪切瑞士军刀：按关键帧快切、合并不重编码，适合粗切素材、拆集与导出再精剪。
 - [video-use](https://github.com/browser-use/video-use) `31,743` — 用编程 Agent 剪视频：把原始素材交给 Claude Code 一类助手，编排并导出成片。
+- [Concat](https://github.com/jub0t/Concat) `23,396` — 开源跨平台剪辑器：本机多轨剪辑、自动字幕、配音和抠像，无水印、不上传，也可经 MCP 交给 Agent。
 - [shotcut](https://github.com/mltframework/shotcut) `15,836` — 跨平台开源时间线剪辑器（Qt / GPLv3），本地多轨剪辑、转场与导出，不绑云端。
 - [palmier-pro](https://github.com/palmier-io/palmier-pro) `14,824` — 面向 AI 的 macOS 视频编辑器。
 - [openreel-video](https://github.com/Augani/openreel-video) `6,625` — 浏览器里的开源 CapCut 替代：无需安装、不上传云、无水印，在网页里完成专业向剪辑。
