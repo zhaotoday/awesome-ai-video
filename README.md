@@ -53,6 +53,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [TapNow](https://app.tapnow.media/) — TapNow：智能体创意画布，把电商广告、短片和生成项目放在同一块画布上。
 - [Takeboard](https://fourques.github.io/Takeboard/) — Takeboard：在浏览器里打开的 ComfyUI 向创作画布。
 - [Helios](https://helios.sdd.cash/gallery) — 自托管生成式 AI 桌面端的作品廊，可看图像和视频生成结果。开源仓库在生成工作室一节。
+- [Floart](https://books-art.com/) — 设计师用的无限画布。可以排图片、音频和 3D，也有 TVC 和短剧 Agent，视频模型包括 Seedance、可灵和 Vidu。
 
 ### 短剧、漫剧与成片
 
@@ -70,6 +71,10 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [GenFlick](https://genflick.com/) — 电影、剧集、音乐视频和广告的 AI 制片厂：同一组角色跨镜头保持一致，覆盖分镜、成片和首映页。
 - [AlphaDrama](https://www.getalphadrama.com) — 小说或剧本转竖屏分集短剧：角色跨镜保持同一张脸，带分镜、配音和字幕；也可以用商品图做带货短片。
 - [Pixmax](https://www.pixmax.cn/) — AI 短剧和漫剧平台：在无限画布上从故事、生图、成片走到配音。
+- [F TITLE](https://www.ftitle.studio/) — 面向内容团队的 AI 视频生产平台：剧本拆解、角色和场景资产、九宫格分镜，画布和模块两种做法，并带团队权限和版本记录。
+- [梦帧 AI](https://mengzhen.work/) — 面向内容团队的 AI 视频生成工作台，支持 Seedance 2.5、参考素材和任务追踪。
+- [塔猴](https://www.tahou.com/) — AI 内容交付平台。需求方发单，平台按工序验收短剧、漫剧、短视频和商单，创作者接单交付。站点写明不满意不结款。
+- [剧幕](https://jumu.zeelin.cn/) — AI 短剧派单。平台把制作单派给接单的人，并提供 AIGC 视频工具。
 - [OpenTalking](https://www.opentalking.net/) — 可私有部署的 AI 数字人，支持实时对话。开源仓库在数字人一节。
 - [AIGCPanel](https://aigcpanel.com/) — 本地数字人系统，做视频合成、声音合成和声音克隆。开源仓库在数字人一节。
 
@@ -152,6 +157,8 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 
 ## 小说写作
 
+- [Pagekin](https://github.com/EthanYoQ/Pagekin) `2,989` — 免费的长篇小说和网文写作软件，仓库原名 AI-Novel-Writer。用章节蓝图、人物时间线和伏笔追踪推进连载，可以续写、审稿和修稿。作品存在本机，模型自己配置。有 Windows 和 macOS，官网是 [orz.md/ai-novel-writer](https://www.orz.md/ai-novel-writer/)。
+- [story-skills](https://github.com/danjdewhurst/story-skills) `469` — 用 Markdown 把故事从开头写到结尾的 Agent Skills，可以装进 Codex 和 Claude Code。
 - [dramatica-flow](https://github.com/ydsgangge-ux/dramatica-flow) `191` — 按 Dramatica 理论写小说的 Agent 引擎：5 层写作管线，管因果链、多线叙事和伏笔。
 
 ## 导演台与预演
@@ -281,6 +288,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [minimax-h3-video-skill](https://github.com/madersasuke/minimax-h3-video-skill) `12` — 风格参考驱动的本地 H3 Skills：PV、MAD、动效、字效、BGM 同步，经 ComfyUI 出片。
 - [minimax-desgin-plugin](https://github.com/MiniMax-AI/minimax-desgin-plugin) `11` — MiniMax Design 的 ComfyUI 插件源码：工作流界面和 Python 推理后端，可在本地跑 H3。
 - [MiniMax Design Plugin 说明](https://www.jxxy.net/ai/articles/minimax-design-plugin-comfyui-local-inference-open-source/) — 觉醒 AI 对这份插件的说明：前端工作流和 H3 本地推理代码已按 GPL-3.0 公开。
+- [Minimax H3 Director Cut 讨论](https://lcz.me/topic/1240/2) — 抡锤者论坛上的讨论。作者在做一套本地 H3 导演剪辑台，仓库就是上面的 [MiniMax-H3-Director-Cut-Studio](https://github.com/karuvanan/MiniMax-H3-Director-Cut-Studio)，项目页在 [lcz.me/project/dcs](https://lcz.me/project/dcs)。帖子里也在对照 MiniMax Design。
 
 ## Agent 框架、数字人与运行时
 
@@ -290,11 +298,13 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [aigcpanel](https://github.com/modstart-lib/aigcpanel) `5,850` — 本地数字人系统：视频合成、声音合成和声音克隆，并管理本地模型。
 - [opentalking](https://github.com/datascale-ai/opentalking) `3,432` — 可私有部署的开源数字人框架，支持实时对话，模型可插拔。
 - [VideoAgent](https://github.com/HKUDS/VideoAgent) `2,177` — EMNLP 2026 VideoAgent：视频理解、剪辑与重制一体的 Agent 框架，一条链路做看懂、剪开、再生成。
+- [JoyAI-VL-Interaction](https://github.com/jd-opensource/JoyAI-VL-Interaction) `2,061` — 京东开源的 8B 实时视频对话模型。对着摄像头或直播流看画面，自己决定开口、沉默，或把难任务交给后台模型。仓库同时带可部署的系统，也能做离线视频理解。演示在 [项目页](https://joyai-vl-video-future-academy-jd.github.io/JoyAI-VL-Interaction/)。
 - [video-ai-talking](https://github.com/yizhi-chengzi/video-ai-talking) `523` — 真人口播合成：上传出镜视频并写好字幕，在浏览器里完成本机配音和对口型，导出竖屏 MP4，密钥留在本地。
 
 ## 模型网关
 
 - [AgnesAI-Models](https://github.com/AgnesAI-Labs/AgnesAI-Models) `5,326` — Agnes AI 官方网关与模型目录：OpenAI 兼容接口统一接文本、图像、视频生成和 Agent 工作流。
+- [RelayClaw](https://relayclaw.cdnfg.com/) — AI 模型网关和管理台。站点说明是用来接入和管理模型。
 
 ## Agent Skills、提示词与导演技能
 
@@ -402,6 +412,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [backgroundremover](https://github.com/nadermx/backgroundremover) `8,197` — 用命令行去掉图片和视频背景。
 - [mediabunny](https://github.com/Vanilagy/mediabunny) `7,574` — 纯 TypeScript 的浏览器媒体工具包：读写并转换 MP4、WebM、MP3、HLS 等，走 WebCodecs，可当网页里的 FFmpeg。
 - [remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks) `6,590` — 去掉图像 / 视频上可见与隐式 AI 水印及来源元数据：SynthID、C2PA、EXIF / IPTC / XMP 等，Python 库 + CLI。
+- [StreamCap](https://github.com/ihmily/StreamCap) `4,492` — 基于 FFmpeg 的多平台直播录制客户端。覆盖抖音、快手、B 站、TikTok、YouTube 等 40 多个直播平台，可循环监控、定时录制，并在录完后转码。有 Windows、macOS 和 Web。
 - [ytb2bili](https://github.com/difyz9/ytb2bili) `1,627` — 从 YouTube 等平台下载视频，并自动处理成可发布的成片。
 - [video-analyse](https://github.com/ta867070117/video-analyse) `660` — 短视频解析接口：覆盖抖音、快手、小红书、微博等平台的去水印解析，给下载和二次加工接 API。
 - [turbores](https://github.com/Vanilagy/turbores) `215` — 浏览器里的 WASM Apple ProRes 解码器：支持 422 / 4444 各档，可和 Mediabunny、WebCodecs 一起用。
