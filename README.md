@@ -268,7 +268,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) `23,324` — 给 Claude Code / Codex 的产品片 Skill：用 Remotion 按镜头配方卡做电影感宣传片，附动效预览、成片模板，并可导出剪映草稿。
 - [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) `22,474` — 给 Claude Code 的代码拍片风格库：99 种现成风格，每种是风格提示词加一条纯代码成片，不调用视频模型。
 - [awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) `16,727` — Claude Opus 5.5 爆款视频案例和提示词合集：原片对照可复现的重制，并持续更新。
-- [stickman-video-director](https://github.com/kaomei/stickman-video-director) `8,917` — 给 Claude Code / Codex 的火柴人视频 Skill：一句话出带配音、字幕和音效的动画短片，多种画风。
+- [stickman-video-director](https://github.com/kaomei/stickman-video-director) `9,165` — 给 Claude Code / Codex 的火柴人视频 Skill：一句话出带配音、字幕和音效的动画短片，多种画风。
 - [seedance-2.0](https://github.com/Emily2040/seedance-2.0) `8,328` — Seedance 2.0 的四模态影视制作流程：把选题收成分镜、提示词和可执行的成片管线。
 - [shuohao-skills](https://github.com/eternityspring/shuohao-skills) `7,282` — AI 短剧 Skill：角色设定、改编大纲、场景道具、剧本和分镜，可在 Claude Code 与 Codex 里用。
 - [drama-skills](https://github.com/zenstory-ai/drama-skills) `5,174` — 开源短剧 / 微短剧 Skills：剧本、角色资产、分镜、图/视频提示词与审查，适配 Claude Code 与 Codex。
