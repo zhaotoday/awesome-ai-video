@@ -112,6 +112,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [Flux Art](https://flux-art.net/zh) — 多模型视觉创作台：图片和视频生成，也做电商主图和详情图。
 - [栖影 AI](https://qiyinghub.com/) — 电商图生视频和商品视觉，可接 Sora、Veo、Seedance 等模型。
 - [易可图](https://www.yiketu.com/) — 电商做图：商品套图、爆款图复刻，以及带货视频。
+- [BrickGPT](https://brickgpt.online/) — 付费视觉演示工具：从成品积木模型照片生成 AI 步骤图和短拼装视频，供创作者演示与商品展示；不提供经验证的实物拼装说明。
 - [绘蛙](https://www.ihuiwa.com/) — 阿里的电商 AI 设计工具，已停止维护。
 
 ## 短剧 / 漫剧 / 影视工业化生产
