@@ -289,6 +289,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [minimax-desgin-plugin](https://github.com/MiniMax-AI/minimax-desgin-plugin) `11` — MiniMax Design 的 ComfyUI 插件源码：工作流界面和 Python 推理后端，可在本地跑 H3。
 - [MiniMax Design Plugin 说明](https://www.jxxy.net/ai/articles/minimax-design-plugin-comfyui-local-inference-open-source/) — 觉醒 AI 对这份插件的说明：前端工作流和 H3 本地推理代码已按 GPL-3.0 公开。
 - [Minimax H3 Director Cut 讨论](https://lcz.me/topic/1240/2) — 抡锤者论坛上的讨论。作者在做一套本地 H3 导演剪辑台，仓库就是上面的 [MiniMax-H3-Director-Cut-Studio](https://github.com/karuvanan/MiniMax-H3-Director-Cut-Studio)，项目页在 [lcz.me/project/dcs](https://lcz.me/project/dcs)。帖子里也在对照 MiniMax Design。
+- [comfyui-wan2-video-api-on-rented-gpu](https://github.com/cloudgpu-app/comfyui-wan2-video-api-on-rented-gpu) — MIT 开源的 ComfyUI + Wan2 视频生成 API 部署套件，含显存预检 CLI、批量工作流脚本与单测（附 [CloudGPU ComfyUI 租卡指南](https://cloudgpu.app/zh/rent-gpu-for-comfyui?utm_source=github&utm_medium=github&utm_campaign=v4)）。
 
 ## Agent 框架、数字人与运行时
 
