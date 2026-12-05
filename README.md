@@ -70,7 +70,8 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [有戏 AI](https://youxi.fullpeace.net/) — 有戏 AI：从剧本到成片的短剧创作工具。
 - [GenFlick](https://genflick.com/) — 电影、剧集、音乐视频和广告的 AI 制片厂：同一组角色跨镜头保持一致，覆盖分镜、成片和首映页。
 - [AlphaDrama](https://www.getalphadrama.com) — 小说或剧本转竖屏分集短剧：角色跨镜保持同一张脸，带分镜、配音和字幕；也可以用商品图做带货短片。
-- [Pixmax](https://www.pixmax.cn/) — AI 短剧和漫剧平台：在无限画布上从故事、生图、成片走到配音。
+- [Pixmax](https://www.pixmax.cn/) — AI 短剧和漫剧平台：在无限画布上从故事、生图、成片走到配音。
+- [Blubiu](https://blubiu.ai/zh) — AI 动画与动漫视频创作平台：先生成并保存角色三视图、场景和道具资产，再通过故事 Agent 或节点画布在单一积分余额下切换 Seedance 2.0/2.5、可灵 4.0、Veo 3.1、Wan 3.0 等 13 个视频模型出片，全套餐无水印。
 - [F TITLE](https://www.ftitle.studio/) — 面向内容团队的 AI 视频生产平台：剧本拆解、角色和场景资产、九宫格分镜，画布和模块两种做法，并带团队权限和版本记录。
 - [梦帧 AI](https://mengzhen.work/) — 面向内容团队的 AI 视频生成工作台，支持 Seedance 2.5、参考素材和任务追踪。
 - [塔猴](https://www.tahou.com/) — AI 内容交付平台。需求方发单，平台按工序验收短剧、漫剧、短视频和商单，创作者接单交付。站点写明不满意不结款。
