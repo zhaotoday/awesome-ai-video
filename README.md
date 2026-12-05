@@ -8,6 +8,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 
 ### 剪辑与时间线
 
+- [RemoveBackgroundFromVideo GIF Background Remover](https://removebackgroundfromvideo.org/gif-background-remover) - 免费在线 AI 视频与动态 GIF 去背景工具，无需绿幕即可导出透明通道。
 - [剪映 CapCut](https://www.capcut.cn/) — 剪映 CapCut：一站式 AI 成片、图片设计、配音与多轨精剪，草稿生态是很多开源流水线的导出目标。
 - [Diffusion Studio](https://diffusion.studio/) — 面向人和编程 Agent 的开源剪辑器：浏览器可直接剪，桌面端用 dapi 看片、改时间线并导出。
 - [OpenReel](https://openreel.video/) — OpenReel 官网：和 AI Agent 对话就能改完整时间线，可接 OpenAI / Anthropic / 自建端点，本地优先、MIT。
