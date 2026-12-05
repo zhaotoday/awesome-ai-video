@@ -83,6 +83,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [JollyToday / GhostCut](https://jollytoday.com/) — JollyToday / GhostCut：擦除硬字幕、语音翻译，并在 100+ 语种配音；面向短剧与电商批量本地化，可走 API。
 - [Vozo](https://www.vozo.ai/) — 视频翻译与配音：160+ 语种译制、声线克隆、口型同步、字幕和画面文字替换，并提供 API。
 - [NextSub](https://www.nextsub.cn/) — NextSub：本地字幕识别和对齐，素材默认留在本机。
+- [VideoTextRemover.ai](https://videotextremover.ai/) — 在线 AI 去除视频硬字幕、短视频字幕与画面文字（重绘背景，不打码不裁剪），支持最高 1080p MP4/MOV，并提供开源 [MCP Server](https://github.com/stimQQ/videotextremover-mcp) 供 Claude / Cursor 直接调用。
 
 ### 广告与轻量成片
 
