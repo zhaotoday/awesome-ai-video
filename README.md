@@ -93,6 +93,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [青虎 AI](https://www.iqinghu.com/) — 电商生图和商品视频工具，支持图片转视频、换背景和 AI 模特。
 - [pixpix](https://www.pixpix.com/zh-CN) — 电商商品图和爆款短视频生成，上传商品图即可出主图、场景图和短视频。
 - [DeepSeen](https://deepseen.ai/) — 面向跨境卖家的图片和视频内容生产线。
+- [ViewGum](https://viewgum.com/) — 输入一个主题，生成带脚本、配音、字幕和音效的 9:16 竖屏短视频，可在时间线上或用对话修改，再导出 MP4，用于 TikTok、Reels 和 Shorts；也提供远程 MCP 给 Claude、ChatGPT 等助手调用。界面为英文。
 
 ### 设计与电商创作
 
