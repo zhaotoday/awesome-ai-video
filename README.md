@@ -400,7 +400,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [pipecat](https://github.com/pipecat-ai/pipecat) `17,645` — 开源实时语音和多模态 Agent 框架，由 Daily 维护。
 - [VideoCaptioner](https://github.com/WEIFENG2333/VideoCaptioner) `16,724` — 卡卡字幕助手：语音识别、字幕断句与校正、翻译、烧录一条链，提供 CLI 和桌面界面，也可交给 Claude Code Skill。
 - [agents](https://github.com/livekit/agents) `15,506` — LiveKit 实时语音 / 视频 AI Agent 框架，用来搭可通话、可看视频的实时智能体。
-- [KrillinAI](https://github.com/krillinai/KrillinAI) `14,946` — 创作者工作台：视频翻译和配音覆盖 120 多种语言，也可让 Agent 做图、音频、视频和剪辑。
+- [OpenCreator](https://github.com/krillinai/OpenCreator) `14,946` — 原 KrillinAI。创作者工作台：视频翻译和配音覆盖 120 多种语言，也可让 Agent 做图、音频、视频和剪辑。
 - [edge-tts](https://github.com/rany2/edge-tts) `12,741` — 调用微软 Edge 的在线语音：神经声线，可出 MP3 和 SRT，不用打开浏览器，也不用 API Key。
 - [ten-framework](https://github.com/TEN-framework/ten-framework) `11,255` — 开源对话式语音 AI Agent 框架，面向实时多轮语音交互与工具调用。
 - [ChatTTS-ui](https://github.com/jianchang512/ChatTTS-ui) `7,669` — 本地网页把文字合成语音，并对外提供 API。
