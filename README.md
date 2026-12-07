@@ -17,6 +17,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [Barz Studio](https://barzvideo.com/) — 浏览器说唱歌词视频：导入音轨，自动或手动画轴，节拍驱动画面，导出竖屏 WebM。不生成歌曲、人声或 AI 画面。
 - [Vidmoat](https://vidmoat.com/) — 把素材交给 Agent，在可改的时间线上切镜、加字幕和调色；Claude、Cursor 也能经 MCP 改同一条时间线，导出 MP4。
 - [Remotion](https://www.remotion.dev/) — 用 React 编写视频并渲染成 MP4，给人和编程 Agent 共用的程序化成片框架。
+- [Recut](https://tryrecut.com/) — 创意 Agent：用一句话编排 fal、Replicate 和 ElevenLabs 上的模型，每一步的结果留在时间线上对比和重跑。
 
 ### 模型
 
@@ -28,6 +29,8 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [Sand.ai](https://sand.ai/) — Sand.ai 的 MAGI-2：单次生成最长约 30 秒、带原生音频的 1080P 视频，支持多模态参考、精确编辑和自动运镜。
 - [AI Chili](https://aichili.ai/) — 自研 Chili 2.0：文生视频、图生视频和数字人口播，最长约 30 秒、1080P，也可把模型部署到私有云。
 - [ArtBox](https://artbox.top/) — Artdance 视频生成 API：文生视频、图生视频，以及多图、多视频和音频参考。
+- [Seedance Now](https://seedancenow.com/) — 独立的多模型视频工作室：可调用 Seedance、可灵、Wan 和 MiniMax 做文生视频和图生视频。与字节跳动无关。
+- [Cyanvid](https://cyanvid.com/) — 多模型视频工作室：文生视频和图生视频，生成前给出积分报价，模型包括 Wan、Seedance、可灵和 Veo。
 
 ### 高光、理解与复刻
 
@@ -77,6 +80,9 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [剧幕](https://jumu.zeelin.cn/) — AI 短剧派单。平台把制作单派给接单的人，并提供 AIGC 视频工具。
 - [OpenTalking](https://www.opentalking.net/) — 可私有部署的 AI 数字人，支持实时对话。开源仓库在数字人一节。
 - [AIGCPanel](https://aigcpanel.com/) — 本地数字人系统，做视频合成、声音合成和声音克隆。开源仓库在数字人一节。
+- [Plot Party](https://plotparty.ai/) — AI 短剧制作台：把剧本拆成分镜，锁定角色和 3D 场景机位，调用 Seedance、可灵、Veo 等模型出片并做多语种配音，也提供 MCP。
+- [Blubiu](https://blubiu.ai/zh) — AI 动画和漫剧工作台：先保存角色、场景和道具，再用故事流程或节点画布切换 Seedance、可灵、Veo、万相等模型出片。
+- [Pavo AI](https://pavoai.app/) — 短剧和社媒短片生成：从一句场景或一张图出镜头，用角色资产让同一张脸跨镜头保持一致。
 
 ### 字幕、翻译与本地化
 
@@ -93,6 +99,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [青虎 AI](https://www.iqinghu.com/) — 电商生图和商品视频工具，支持图片转视频、换背景和 AI 模特。
 - [pixpix](https://www.pixpix.com/zh-CN) — 电商商品图和爆款短视频生成，上传商品图即可出主图、场景图和短视频。
 - [DeepSeen](https://deepseen.ai/) — 面向跨境卖家的图片和视频内容生产线。
+- [ViewGum](https://viewgum.com/) — 输入一行主题，生成带配音、字幕和音效的 9:16 竖屏短视频，可对话修改后导出 MP4，也提供远程 MCP。
 
 ### 设计与电商创作
 
@@ -305,6 +312,8 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 
 - [AgnesAI-Models](https://github.com/AgnesAI-Labs/AgnesAI-Models) `5,334` — Agnes AI 官方网关与模型目录：OpenAI 兼容接口统一接文本、图像、视频生成和 Agent 工作流。
 - [RelayClaw](https://relayclaw.cdnfg.com/) — AI 模型网关和管理台。站点说明是用来接入和管理模型。
+- [i2v.ai](https://i2v.ai/) — 图片和视频模型的 API 与 MCP 网关：多个模型走同一套接口，付费任务先报价，可设置单次消费上限。
+- [Giky API](https://gikyapi.com/) — 文生视频和图生视频的 REST 与 MCP 网关：用预充值积分提交异步任务，再取回结果。
 
 ## Agent Skills、提示词与导演技能
 
@@ -352,7 +361,9 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [Generative-Media-Skills](https://github.com/SamurAIGPT/Generative-Media-Skills) `65` — 给 Claude Code / Cursor / Gemini CLI 用的多模态生成 Skills，经 muapi.ai 出图、视频和音频。
 - [dsh-directorx](https://github.com/LaplaceYoung/dsh-directorx) `53` — DeepSeek Harness 插件：视频、图像和音频 Skill，并可配置视觉和视频模型。
 - [aliang-skills](https://github.com/aliang2052/aliang-skills) `32` — 一句话走完的 AIGC Skills 合集，其中包含短剧成片、配音和多人播客。
+- [roblox-style-video](https://github.com/yuzhang-zhong/roblox-style-video) `10` — 方块人竖屏短视频 Skill：锁定角色比例，出四镜头分镜和本地 3D 预演，再写成可灵、即梦、海螺等模型的提示词。
 - [Speclip 短剧解说 Skill](https://skillsmp.com/creators/linyqh/speclip-skills/short-drama-video-drama-explainer) — SkillsMP 上的 drama-explainer：解说配音穿插原片高张力片段，产出可剪脚本、配音、分镜和短剧解说成片。
+- [Launchry Cold Start](https://github.com/SnapSnap-LLC/awesome-gpt-6-2-sol-videos/tree/main/skills/launchry-cold-start) — 给 Codex 和 Claude Code 的产品演示片 Skill：把一项功能做成可改的 HTML 影片和镜头。
 
 ## 手绘讲解与白板动画
 
@@ -379,6 +390,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [DeepSeek-Harness-Video-Director](https://github.com/chiphoton/DeepSeek-Harness-Video-Director) `74` — DeepSeek Harness 的节点式视频导演：把剧本、提示词、图像、音频和视频串成画布，可接 ComfyUI、Ollama 和 MiniMax H3。
 - [dsh-plugin-aigc-canvas](https://github.com/HuanLinOTO/dsh-plugin-aigc-canvas) `19` — DeepSeek Harness 插件：无限画布，带 ffmpeg 后处理和重抽。
 - [MagicPot](https://github.com/MagicPotTeam/MagicPot-Terrarium) `16` — 桌面 AI 工作台：把对话、ComfyUI、参考画布和视频生成放在同一个客户端里。
+- [zaowu](https://github.com/wqe1212/zaowu) `3` — 造物：本地桌面创作台，把对话展开成可读的节点流程，带无限画布和 3D 导演台，并用本机 FFmpeg 导出 1080P。
 
 ## 语音、配音与转写
 
