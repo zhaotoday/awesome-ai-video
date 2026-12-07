@@ -292,6 +292,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [ComfyUI-MiniMax-H3-Studio](https://github.com/thaakeno/ComfyUI-MiniMax-H3-Studio) `147` — ComfyUI 上的 MiniMax H3 静帧工作室，生成时可以带参考图。
 - [minimax-h3-opencode-skills](https://github.com/unknowlei/minimax-h3-opencode-skills) `144` — OpenCode 用 H3 技能包：导演、路由、多镜规划、提示词生成与成片复审。
 - [reference-video-director](https://github.com/sgyno09-source/reference-video-director) `139` — 参考视频导演：以参考片约束 H3 / 参考视频向生成，对齐运动、节奏与镜头语言。
+- [Colab Tools](https://github.com/LJMStark/Colab-Tools) `57` — MIT 开源的 macOS 与 Windows 桌面应用，通过 `google-colab-cli` 在 Colab 启动 MiniMax H3 ComfyUI 工作流，支持 GPU 队列回退与空闲自动关机。
 - [minimax-h3-video-skill](https://github.com/madersasuke/minimax-h3-video-skill) `12` — 风格参考驱动的本地 H3 Skills：PV、MAD、动效、字效、BGM 同步，经 ComfyUI 出片。
 - [minimax-desgin-plugin](https://github.com/MiniMax-AI/minimax-desgin-plugin) `11` — MiniMax Design 的 ComfyUI 插件源码：工作流界面和 Python 推理后端，可在本地跑 H3。
 - [MiniMax Design Plugin 说明](https://www.jxxy.net/ai/articles/minimax-design-plugin-comfyui-local-inference-open-source/) — 觉醒 AI 对这份插件的说明：前端工作流和 H3 本地推理代码已按 GPL-3.0 公开。
