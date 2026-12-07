@@ -119,6 +119,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [Flux Art](https://flux-art.net/zh) — 多模型视觉创作台：图片和视频生成，也做电商主图和详情图。
 - [栖影 AI](https://qiyinghub.com/) — 电商图生视频和商品视觉，可接 Sora、Veo、Seedance 等模型。
 - [易可图](https://www.yiketu.com/) — 电商做图：商品套图、爆款图复刻，以及带货视频。
+- [帧灵 FrameSprite](https://cn.framesprite.com/) — AI 2D 游戏角色动画与精灵图生成器：单图生成透明 PNG 序列帧、GIF 与 Unity/Godot/Cocos 精灵表（接入 MiniMax H3），另提供免费浏览器精灵表与 2D 瓦片地图工具。
 - [绘蛙](https://www.ihuiwa.com/) — 阿里的电商 AI 设计工具，已停止维护。
 
 ## 短剧 / 漫剧 / 影视工业化生产
