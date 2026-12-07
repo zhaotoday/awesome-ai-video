@@ -69,6 +69,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [MagicLight 短剧应用](https://magiclight.ai/tools/short-drama-app/) — MagicLight 短剧应用：脚本到角色、场景、口播成片，37 种声线、20+ 画风、跨集角色不重置，支持多语言与 720p/1080p 导出。
 - [有戏 AI](https://youxi.fullpeace.net/) — 有戏 AI：从剧本到成片的短剧创作工具。
 - [GenFlick](https://genflick.com/) — 电影、剧集、音乐视频和广告的 AI 制片厂：同一组角色跨镜头保持一致，覆盖分镜、成片和首映页。
+- [Plot Party](https://plotparty.ai/) — AI 短剧与漫剧制作工作台：从剧本拆解分镜，锁定角色参考与 3D 场景机位，调用 Seedance、可灵、Veo 等模型出片并做 40+ 语种配音对口型，另提供托管 MCP 供 Claude、Cursor 调用。
 - [AlphaDrama](https://www.getalphadrama.com) — 小说或剧本转竖屏分集短剧：角色跨镜保持同一张脸，带分镜、配音和字幕；也可以用商品图做带货短片。
 - [Pixmax](https://www.pixmax.cn/) — AI 短剧和漫剧平台：在无限画布上从故事、生图、成片走到配音。
 - [F TITLE](https://www.ftitle.studio/) — 面向内容团队的 AI 视频生产平台：剧本拆解、角色和场景资产、九宫格分镜，画布和模块两种做法，并带团队权限和版本记录。
