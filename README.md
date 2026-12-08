@@ -46,6 +46,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 ### 分镜与预演
 
 - [Shotline](https://naicongh.gumroad.com/l/shotline) — 离线浏览器分镜台：把简报整理成带时长的镜头表，锁定角色、服装和道具，再导出 JSON、CSV 或 Markdown 提示词。
+- [NicheCue](https://facelessyoutubeniches.com/zh/) — 免费免登录的无露脸 YouTube 选题与分拍脚本大纲库（EN/ZH）：收录 61 个赛道与 743 套基于人工字幕拆解的脚本大纲、B-roll 线索及非真实内容自检表。
 
 ### 画布与节点工作流
 
