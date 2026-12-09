@@ -100,6 +100,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [pixpix](https://www.pixpix.com/zh-CN) — 电商商品图和爆款短视频生成，上传商品图即可出主图、场景图和短视频。
 - [DeepSeen](https://deepseen.ai/) — 面向跨境卖家的图片和视频内容生产线。
 - [ViewGum](https://viewgum.com/) — 输入一行主题，生成带配音、字幕和音效的 9:16 竖屏短视频，可对话修改后导出 MP4，也提供远程 MCP。
+- [ReelsMakerAI](https://reelsmakerai.com/) — 输入主题、粘贴脚本或文章链接，生成带 AI 配音、逐词字幕和配乐的竖屏 Shorts / Reels，可在时间线里修改，也能按计划自动发布到 YouTube 和 Instagram。第一条视频免费。
 
 ### 设计与电商创作
 
