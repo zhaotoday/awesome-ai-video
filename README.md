@@ -31,6 +31,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [ArtBox](https://artbox.top/) — Artdance 视频生成 API：文生视频、图生视频，以及多图、多视频和音频参考。
 - [Seedance Now](https://seedancenow.com/) — 独立的多模型视频工作室：可调用 Seedance、可灵、Wan 和 MiniMax 做文生视频和图生视频。与字节跳动无关。
 - [Cyanvid](https://cyanvid.com/) — 多模型视频工作室：文生视频和图生视频，生成前给出积分报价，模型包括 Wan、Seedance、可灵和 Veo。
+- [HappyWan](https://happywan4.video/zh) — 独立的阿里万相 4.0（HappyWan）在线视频工作台：支持 2–45 秒单镜头原生有声视频、文生/首帧/首尾帧/单尾帧模式与 7 种画幅，按秒透明计费（480P/720P/1080P），免企业云认证。与阿里巴巴集团及阿里云无关。
 
 ### 高光、理解与复刻
 
