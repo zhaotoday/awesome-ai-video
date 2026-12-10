@@ -453,6 +453,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [HoneyVid](https://honeyvid.ai/) — 选一条热门视频，放进人物、宠物或角色的照片，生成由它出演的新版本；每条生成前标出积分价格。
 - [ReelAI](https://tryreelai.com/) — 一张照片套热门动作预设，做成竖屏短视频，也可以自己写提示词。
 - [Angry Dance](https://angrydance.com/) — 一张人物或宠物照片套跳舞、整蛊和肖像特效，做成无水印 9:16 短片；生成前标出积分价格。
+- [TalkPix](https://www.talkpix.ai/) — 一张人物、宠物或商品照片套热门模板（圣诞老人、宠物拆礼物等），或配上打字脚本 / 自己的录音做对口型说话视频；网页、iOS、Android 和 REST API，生成前标出积分价格。
 
 ## 云厂商智能剪辑 / 高光拆条
 
