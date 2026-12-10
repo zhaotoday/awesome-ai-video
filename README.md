@@ -307,6 +307,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [VideoAgent](https://github.com/HKUDS/VideoAgent) `2,219` — EMNLP 2026 VideoAgent：视频理解、剪辑与重制一体的 Agent 框架，一条链路做看懂、剪开、再生成。
 - [JoyAI-VL-Interaction](https://github.com/jd-opensource/JoyAI-VL-Interaction) `2,064` — 京东开源的 8B 实时视频对话模型。对着摄像头或直播流看画面，自己决定开口、沉默，或把难任务交给后台模型。仓库同时带可部署的系统，也能做离线视频理解。演示在 [项目页](https://joyai-vl-video-future-academy-jd.github.io/JoyAI-VL-Interaction/)。
 - [video-ai-talking](https://github.com/yizhi-chengzi/video-ai-talking) `528` — 真人口播合成：上传出镜视频并写好字幕，在浏览器里完成本机配音和对口型，导出竖屏 MP4，密钥留在本地。
+- [gflow (gflow-cli)](https://github.com/ffroliva/gflow-cli) — 开源 Google Flow CLI 与 MCP Server（支持 Veo 3.1、Omni 视频生成与 Nano Banana Pro / Imagen 图像生成），可直接在终端或 Claude Code、Cursor、Codex 中自动化调用。
 
 ## 模型网关
 
