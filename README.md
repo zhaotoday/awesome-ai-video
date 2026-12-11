@@ -314,6 +314,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [RelayClaw](https://relayclaw.cdnfg.com/) — AI 模型网关和管理台。站点说明是用来接入和管理模型。
 - [i2v.ai](https://i2v.ai/) — 图片和视频模型的 API 与 MCP 网关：多个模型走同一套接口，付费任务先报价，可设置单次消费上限。
 - [Giky API](https://gikyapi.com/) — 文生视频和图生视频的 REST 与 MCP 网关：用预充值积分提交异步任务，再取回结果。
+- [HaryAI](https://haryai.com/zh) — 视频、图片和对话模型的折扣商店：Seedance 2.5、HappyWan、Nano Banana、Seedream、DeepSeek 等按官方价打折，一个按量付费的余额，OpenAI / Anthropic 格式 API，也能在 Claude Code、Codex、ComfyUI 和 n8n 里用。
 
 ## Agent Skills、提示词与导演技能
 
