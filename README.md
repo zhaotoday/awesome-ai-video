@@ -353,7 +353,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [video-recap-skills](https://github.com/zenstory-ai/video-recap-skills) `677` — 视频解说 Skill：自动切镜头、看画面写解说、配音合成，并可导出剪映草稿。
 - [opus-video-skills](https://github.com/tuzhechen2005/opus-video-skills) `636` — 给 Claude Code 里 Opus 5.5 的做视频 Skills：每帧和每个音符都用代码生成，一种风格一个 Skill，如手绘动画和动态字幕短片。
 - [jianying-editor-skill](https://github.com/isYangs/jianying-editor-skill) `619` — 剪映自动化 Skill：用自然语言写文案、配音、加字幕、选音乐、上特效并导出。
-- [skills](https://github.com/heygen-com/skills) `604` — HeyGen 官方 Agent Skills：通过 v3 Video Agent 流水线创建数字人和做视频。
+- [heygen-com/skills](https://github.com/heygen-com/skills) `604` — HeyGen 官方 Agent Skills：通过 v3 Video Agent 流水线创建数字人和做视频。
 - [video-director](https://github.com/win4r/video-director) `589` — 给 Claude Code 的代码成片 Skill：用 HTML、Canvas 或 Remotion 逐帧渲染短片，并检查时间线和成片。
 - [chaojifeng-video-design](https://github.com/mileson/chaojifeng-video-design) `581` — 给 Agent 的视频设计 Skill：主线、分镜、声画节奏、制作和验收。
 - [video-fetcher-to-markdown](https://github.com/JimmySadek/video-fetcher-to-markdown) `552` — 把 YouTube、Instagram、TikTok、X 等视频链接转成可放进 Obsidian 的 Markdown 笔记：字幕或本地 Whisper 转写、画面帧、元数据和时间戳。
@@ -370,7 +370,6 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [editor-pro-max](https://github.com/soyenriquerocha/editor-pro-max) `324` — 用 Remotion 和 Claude Code 做的 AI 视频编辑：用自然语言描述视频，出专业 MP4，含 25 个组件、9 套模板和 7 个 Skill。
 - [smy-seedance-storyboard](https://github.com/liangdabiao/smy-seedance-storyboard) `308` — 给一个故事，出一套能直接拿去生图、生视频的上美影风格短剧制作文档，复古手绘动画味。
 - [awesome-seedance-2.5-prompts-skills](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills) `288` — 100+ 条带视频预览的 Seedance 2.5 提示词，加一个可装的 Skill：优化提示词、做分镜并调用 Seedance 出片。
-- [stickman-video-director](https://github.com/CryptoYuyyy02/stickman-video-director) `265` — Muse 版火柴人视频导演 Skill：场景生成、配音、BGM 和剪辑。
 - [vibe-knowledge-video](https://github.com/xiazhuo123456789/vibe-knowledge-video) `264` — 「Vibe 知识大赏」风格的知识短视频 Skill：纯代码生成，无配音，双语字幕、合成 BGM、历史文献再现，风格规范取自 8 条抖音爆款原片的逐帧分析。
 - [video-clone-lite](https://github.com/liangdabiao/video-clone-lite) `257` — 轻量视频复刻：给一条参考视频，按自己的商品和效果做出同款或同结构的新视频，过程可控、可改。
 - [workrally](https://github.com/Tencent/workrally) `227` — 腾讯开源的漫剧 Agent Skill：把生图、生视频、画布和场次制作交给 Agent 调用。
@@ -384,7 +383,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [ecommerce-video-skills](https://github.com/xianyu110/ecommerce-video-skills) `183` — 12 个电商短视频 Skills：3 秒钩子、卖点分镜、图生视频提示词、edge-tts 配音、字幕花字、ffmpeg 自动成片，导出抖音 / TikTok Shop / 视频号，也含直播切片、多语言配音和封面 A/B。
 - [motion-video-skill](https://github.com/unclejobs-ai/motion-video-skill) `183` — 15–90 秒动态图形、宣传片和角色视频 Skill：参考分析、七道阶段门，Remotion 和 HyperFrames 两种渲染引擎。
 - [video-skills-toolkit](https://github.com/bozhouDev/video-skills-toolkit) `173` — Remotion 用的视频 Skill：口播、素描故事，以及音频转字幕。
-- [skills](https://github.com/video-db/skills) `161` — 服务端视频流程 Skills：接入、理解、搜索、剪辑和流式输出。
+- [video-db/skills](https://github.com/video-db/skills) `161` — 服务端视频流程 Skills：接入、理解、搜索、剪辑和流式输出。
 - [motion-skill](https://github.com/derek-zhuolin/motion-skill) `144` — 不出镜，用文案或录音把想法做成视频：Codex + Remotion 的动态图形 Skill，可用真实素材和字幕，工程可改，附 96 个动效研究。
 - [ecom-video-seedance-prompt](https://github.com/liangdabiao/ecom-video-seedance-prompt) `142` — 带货视频复刻 Skill：用视觉模型把爆款拆成镜头卡，再写成可直接粘贴进即梦 Seedance 的提示词，支持忠实复刻、自然流和付费流。
 - [chaojifeng-video-content-creator](https://github.com/mileson/chaojifeng-video-content-creator) `118` — 中文视频内容创作 Skill：脚本、分镜、口播音频清理、148 种 HTML / GSAP 特效、字幕和发布包。
