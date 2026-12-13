@@ -204,6 +204,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [qietiao_ai](https://github.com/qietiao/qietiao_ai) `90` — 茄条短视频智能体：对标文案、仿写、声线克隆、数字人口播、画中画、多镜混剪、字幕 BGM、标题封面到多平台发布。
 - [dev-shorts-ai](https://github.com/quanxuanji/dev-shorts-ai) `21` — 面向开发者内容的 AI 短视频项目，把技术讲解做成可批量生产的短视频流水线。
 - [dsh-image-video](https://github.com/ihero3/dsh-image-video) `11` — DeepSeek Harness 插件：文生图和文生视频，可切换 MiniMax H3、Wan 和 Seedance。
+- [HappyWan](https://happywanai.art/) — 基于 Wan 视频模型的在线文生视频与图生视频工作台，支持多画幅比例、镜头运动控制与快速出片。
 
 ## 换脸
 
