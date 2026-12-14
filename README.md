@@ -100,6 +100,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [pixpix](https://www.pixpix.com/zh-CN) — 电商商品图和爆款短视频生成，上传商品图即可出主图、场景图和短视频。
 - [DeepSeen](https://deepseen.ai/) — 面向跨境卖家的图片和视频内容生产线。
 - [ViewGum](https://viewgum.com/) — 输入一行主题，生成带配音、字幕和音效的 9:16 竖屏短视频，可对话修改后导出 MP4，也提供远程 MCP。
+- [NENE Video](https://nene.video/talkpix-alternative) — 上传 1 张照片生成开口说话与对口型短视频的浏览器工具，支持免费首帧预览，免订阅按需导出 1080p MP4。
 
 ### 设计与电商创作
 
