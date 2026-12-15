@@ -232,6 +232,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [ai-highlight-clip](https://github.com/toki-plus/ai-highlight-clip) `110` — 长视频高光剪辑：Whisper 转写 + LLM 评分和标题，把课程、访谈、直播回放切成一批可发短视频，PyQt5 + FFmpeg。
 - [DramaClip](https://github.com/efarsoft/DramaClip) `97` — 短剧高光双模式：原片直剪或 AI 解说，一次处理 1～N 集，自动出符合分发规范的竖屏高光成片。
 - [ai-mixed-cut](https://github.com/toki-plus/ai-mixed-cut) `94` — 高客单向混剪引擎：先解构爆款结构再重构素材，自动生成高还原、偏原创的短视频（LLM + FFmpeg）。
+- [CancelYourSaas/hookcut-mcp](https://github.com/CancelYourSaas/hookcut-mcp) `0` — Hookcut：把长视频切成带品牌包装和字幕的竖屏短片，由 AI 挑选高光片段；免费 MIT 的 MCP 服务器，本机运行，npm 安装。
 
 ## 时间线剪辑器、无损切割与草稿导出
 
