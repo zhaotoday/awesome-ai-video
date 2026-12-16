@@ -31,6 +31,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [ArtBox](https://artbox.top/) — Artdance 视频生成 API：文生视频、图生视频，以及多图、多视频和音频参考。
 - [Seedance Now](https://seedancenow.com/) — 独立的多模型视频工作室：可调用 Seedance、可灵、Wan 和 MiniMax 做文生视频和图生视频。与字节跳动无关。
 - [Cyanvid](https://cyanvid.com/) — 多模型视频工作室：文生视频和图生视频，生成前给出积分报价，模型包括 Wan、Seedance、可灵和 Veo。
+- [Kleo AI](https://kleooai.com/) — 对话式 AI 创作工作室：用 Seedance 2.5、可灵 4.0、Wan 3.0 和 MiniMax 做文生视频和图生视频，也能出图、配音和配乐；每次生成前给出积分价格，并提供远程 MCP 给 Claude、ChatGPT 调用。
 
 ### 高光、理解与复刻
 
