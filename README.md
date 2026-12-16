@@ -32,6 +32,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [Seedance Now](https://seedancenow.com/) — 独立的多模型视频工作室：可调用 Seedance、可灵、Wan 和 MiniMax 做文生视频和图生视频。与字节跳动无关。
 - [Cyanvid](https://cyanvid.com/) — 多模型视频工作室：文生视频和图生视频，生成前给出积分报价，模型包括 Wan、Seedance、可灵和 Veo。
 - [Wan 2.7 Studio](https://wan27.org/wan2-2-free) — 第三方 Wan 视频生成工作室，可在线试用 Wan 2.2，并提供 ComfyUI 工作流、模型下载和显存选配指南。
+- [Higgsfield KR](https://higgsfield.co.kr/) — 面向韩国创作者的多模型 AI 视频与图像工作室：支持 Seedance 2.5、可灵 4.0、HappyWan、MiniMax H3、Soul 2.0 与韩语/KRW 计费，提供免费试用积分与提示词画廊。
 
 ### 高光、理解与复刻
 
