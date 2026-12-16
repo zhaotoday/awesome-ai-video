@@ -31,6 +31,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [ArtBox](https://artbox.top/) — Artdance 视频生成 API：文生视频、图生视频，以及多图、多视频和音频参考。
 - [Seedance Now](https://seedancenow.com/) — 独立的多模型视频工作室：可调用 Seedance、可灵、Wan 和 MiniMax 做文生视频和图生视频。与字节跳动无关。
 - [Cyanvid](https://cyanvid.com/) — 多模型视频工作室：文生视频和图生视频，生成前给出积分报价，模型包括 Wan、Seedance、可灵和 Veo。
+- [KeyCine](https://keycine.com/) — 独立多模型视频工作室：支持文生视频、图生视频、首尾帧过渡与双模型并排 A/B 对比，生成前明确标出积分单价，覆盖 HappyWan、可灵 4.5/4.0/3.0、Veo 3.1 Fast/Lite、Seedance 2.5/2.0、Wan 3.0/2.6、Vidu Q3 Turbo 与 Hailuo 3 Max（12 款官方模型），采用 180 天一次性积分包，默认私有存储。
 
 ### 高光、理解与复刻
 
