@@ -31,6 +31,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [ArtBox](https://artbox.top/) — Artdance 视频生成 API：文生视频、图生视频，以及多图、多视频和音频参考。
 - [Seedance Now](https://seedancenow.com/) — 独立的多模型视频工作室：可调用 Seedance、可灵、Wan 和 MiniMax 做文生视频和图生视频。与字节跳动无关。
 - [Cyanvid](https://cyanvid.com/) — 多模型视频工作室：文生视频和图生视频，生成前给出积分报价，模型包括 Wan、Seedance、可灵和 Veo。
+- [Wan 2.7 Studio](https://wan27.org/wan2-2-free) — 第三方 Wan 视频生成工作室，可在线试用 Wan 2.2，并提供 ComfyUI 工作流、模型下载和显存选配指南。
 
 ### 高光、理解与复刻
 
@@ -100,6 +101,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [pixpix](https://www.pixpix.com/zh-CN) — 电商商品图和爆款短视频生成，上传商品图即可出主图、场景图和短视频。
 - [DeepSeen](https://deepseen.ai/) — 面向跨境卖家的图片和视频内容生产线。
 - [ViewGum](https://viewgum.com/) — 输入一行主题，生成带配音、字幕和音效的 9:16 竖屏短视频，可对话修改后导出 MP4，也提供远程 MCP。
+- [ReelsMakerAI](https://reelsmakerai.com/) — 输入主题、脚本或文章链接，生成带配音、字幕和配乐的竖屏短视频，可在时间线上编辑并定时发布。
 
 ### 设计与电商创作
 
@@ -486,6 +488,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [HoneyVid](https://honeyvid.ai/) — 选一条热门视频，放进人物、宠物或角色的照片，生成由它出演的新版本；每条生成前标出积分价格。
 - [ReelAI](https://tryreelai.com/) — 一张照片套热门动作预设，做成竖屏短视频，也可以自己写提示词。
 - [Angry Dance](https://angrydance.com/) — 一张人物或宠物照片套跳舞、整蛊和肖像特效，做成无水印 9:16 短片；生成前标出积分价格。
+- [TalkPix](https://www.talkpix.ai/) — 将人物、宠物或商品照片套入短视频模板，也可输入台词或上传录音生成对口型视频。使用他人的肖像或声音须取得明确授权。
 
 ## 云厂商智能剪辑 / 高光拆条
 
