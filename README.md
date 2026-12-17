@@ -314,6 +314,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [RelayClaw](https://relayclaw.cdnfg.com/) — AI 模型网关和管理台。站点说明是用来接入和管理模型。
 - [i2v.ai](https://i2v.ai/) — 图片和视频模型的 API 与 MCP 网关：多个模型走同一套接口，付费任务先报价，可设置单次消费上限。
 - [Giky API](https://gikyapi.com/) — 文生视频和图生视频的 REST 与 MCP 网关：用预充值积分提交异步任务，再取回结果。
+- [MartLLM](https://martllm.com/?ref=agent:awesome-ai-video) — 一个 API Key 调用 660 个 AI 模型的 API 与 MCP 网关：视频、图片、音乐、语音、3D 和文本走同一套 OpenAI 风格接口；视频任务运行前给出最高费用，失败的视频不计费。
 
 ## Agent Skills、提示词与导演技能
 
