@@ -308,6 +308,8 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 
 ## Agent Skills、提示词与导演技能
 
+- [seedance-2-6-prompts](https://github.com/apimodels/seedance-2-6-prompts) — Seedance 2.6（原生 4K）与 2.6 Flash（1080p）40 条独立创作者实测提示词开源数据集（JSONL/JSON），含多镜切镜时间轴、物理动作改写规律与两段式 Python 生产脚本（MIT）。
+
 - [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) `23,619` — 给 Claude Code / Codex 的产品片 Skill：用 Remotion 按镜头配方卡做电影感宣传片，附动效预览、成片模板，并可导出剪映草稿。
 - [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) `22,945` — 给 Claude Code 的代码拍片风格库：99 种现成风格，每种是风格提示词加一条纯代码成片，不调用视频模型。
 - [awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) `16,836` — Claude Opus 5.5 爆款视频案例和提示词合集：原片对照可复现的重制，并持续更新。
