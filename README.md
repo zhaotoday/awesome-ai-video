@@ -304,6 +304,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [InfiniteTalk](https://github.com/MeiGen-AI/InfiniteTalk) `8,545` — 不限时长的说话视频生成，支持图生视频和视频生视频。
 - [aigcpanel](https://github.com/modstart-lib/aigcpanel) `5,897` — 本地数字人系统：视频合成、声音合成和声音克隆，并管理本地模型。
 - [opentalking](https://github.com/datascale-ai/opentalking) `3,477` — 可私有部署的开源数字人框架，支持实时对话，模型可插拔。
+- [gflow-cli](https://github.com/ffroliva/gflow-cli) `2,405` — 非 Google 官方的 Flow CLI 与 MCP：用本人已登录的 Flow 会话，在终端或 Claude Code、Cursor、Codex 里调用 Veo 3.1、Omni 视频和 Nano Banana / Imagen 图像生成。
 - [VideoAgent](https://github.com/HKUDS/VideoAgent) `2,231` — EMNLP 2026 VideoAgent：视频理解、剪辑与重制一体的 Agent 框架，一条链路做看懂、剪开、再生成。
 - [JoyAI-VL-Interaction](https://github.com/jd-opensource/JoyAI-VL-Interaction) `2,068` — 京东开源的 8B 实时视频对话模型。对着摄像头或直播流看画面，自己决定开口、沉默，或把难任务交给后台模型。仓库同时带可部署的系统，也能做离线视频理解。演示在 [项目页](https://joyai-vl-video-future-academy-jd.github.io/JoyAI-VL-Interaction/)。
 - [video-ai-talking](https://github.com/yizhi-chengzi/video-ai-talking) `532` — 真人口播合成：上传出镜视频并写好字幕，在浏览器里完成本机配音和对口型，导出竖屏 MP4，密钥留在本地。
