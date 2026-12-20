@@ -318,7 +318,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 
 ## Agent Skills、提示词与导演技能
 
-- [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) `28,781` — 给 Claude Code 的代码拍片风格库：99 种现成风格，每种是风格提示词加一条纯代码成片，不调用视频模型。
+- [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) `31,160` — 给 Claude Code 的代码拍片风格库：99 种现成风格，每种都配风格提示词和一条完全用代码制作的示范短片，不调用视频生成模型。
 - [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) `26,649` — 用 Claude Code 或 Codex 制作产品宣传片，提供镜头配方和可编辑的 Remotion 工程。
 - [awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) `17,607` — Claude Opus 5.5 爆款视频案例和提示词合集：原片对照可复现的重制，并持续更新。
 - [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director) `11,392` — 给 Claude Code / Codex 的火柴人视频 Skill：一句话出带配音、字幕和音效的动画短片，多种画风。
