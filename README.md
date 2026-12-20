@@ -397,6 +397,8 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [realistic-portrait-video](https://github.com/liangdabiao/realistic-portrait-video) `33` — 人物照片转视频提示词 Skill：给一张人物照片，写出视频模型能看懂的中文提示词，让人动起来，不换脸，像真实摄影机拍的。
 - [aliang-skills](https://github.com/aliang2052/aliang-skills) `32` — 一句话走完的 AIGC Skills 合集，其中包含短剧成片、配音和多人播客。
 - [roblox-style-video](https://github.com/yuzhang-zhong/roblox-style-video) `19` — 方块人竖屏短视频 Skill：锁定角色比例，出四镜头分镜和本地 3D 预演，再写成可灵、即梦、海螺等模型的提示词。
+- [minecraft-style-video](https://github.com/yuzhang-zhong/minecraft-style-video) `3` — 规划体素短片的四镜分镜，检查角色和方块比例，在本地预演道具的跨镜衔接。
+- [lego-style-video](https://github.com/yuzhang-zhong/lego-style-video) `1` — 制作积木定格分镜和本地关键帧，对照人仔的视线、抓取动作和积木位置。
 - [Speclip 短剧解说 Skill](https://skillsmp.com/creators/linyqh/speclip-skills/short-drama-video-drama-explainer) — SkillsMP 上的 drama-explainer：解说配音穿插原片高张力片段，产出可剪脚本、配音、分镜和短剧解说成片。
 - [Launchry Cold Start](https://github.com/SnapSnap-LLC/awesome-gpt-6-2-sol-videos/tree/main/skills/launchry-cold-start) — 给 Codex 和 Claude Code 的产品演示片 Skill：把一项功能做成可改的 HTML 影片和镜头。
 
