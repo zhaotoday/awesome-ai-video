@@ -315,6 +315,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [RelayClaw](https://relayclaw.cdnfg.com/) — AI 模型网关和管理台。站点说明是用来接入和管理模型。
 - [i2v.ai](https://i2v.ai/) — 图片和视频模型的 API 与 MCP 网关：多个模型走同一套接口，付费任务先报价，可设置单次消费上限。
 - [Giky API](https://gikyapi.com/) — 文生视频和图生视频的 REST 与 MCP 网关：用预充值积分提交异步任务，再取回结果。
+- [Muart API](https://muart.ai/) — 图像、视频与音频模型的统一 REST 与无状态远程 MCP 网关（`https://muart.ai/mcp`）：单 Key 接入 Veo / Wan / Seedance / Nano Banana 等模型，任务前报价、失败任务自动退回积分。
 
 ## Agent Skills、提示词与导演技能
 
