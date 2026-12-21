@@ -399,6 +399,8 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [roblox-style-video](https://github.com/yuzhang-zhong/roblox-style-video) `19` — 方块人竖屏短视频 Skill：锁定角色比例，出四镜头分镜和本地 3D 预演，再写成可灵、即梦、海螺等模型的提示词。
 - [Speclip 短剧解说 Skill](https://skillsmp.com/creators/linyqh/speclip-skills/short-drama-video-drama-explainer) — SkillsMP 上的 drama-explainer：解说配音穿插原片高张力片段，产出可剪脚本、配音、分镜和短剧解说成片。
 - [Launchry Cold Start](https://github.com/SnapSnap-LLC/awesome-gpt-6-2-sol-videos/tree/main/skills/launchry-cold-start) — 给 Codex 和 Claude Code 的产品演示片 Skill：把一项功能做成可改的 HTML 影片和镜头。
+- [awesome-muse-video-2-videos](https://github.com/mofa-si/awesome-muse-video-2-videos) — Meta Muse Video 2（4–30 秒原生立体声、最多 20 参考图 + 5 参考音频）精选视频、作者原文提示词与可安装 Agent Skill，附托管 SunoMV MCP（`suno.bi/api/mcp`）。
+- [sunomv-skill](https://github.com/mofa-si/sunomv-skill) — SunoMV 的 Agent Skills（`song-to-mv` + `muse-video-2`）与托管 HTTP MCP，一行安装即可把 Suno 歌曲或提示词做成带原生音频与口型的音乐 MV。
 
 ## 手绘讲解与白板动画
 
