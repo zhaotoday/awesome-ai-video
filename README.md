@@ -315,6 +315,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [RelayClaw](https://relayclaw.cdnfg.com/) — AI 模型网关和管理台。站点说明是用来接入和管理模型。
 - [i2v.ai](https://i2v.ai/) — 图片和视频模型的 API 与 MCP 网关：多个模型走同一套接口，付费任务先报价，可设置单次消费上限。
 - [Giky API](https://gikyapi.com/) — 文生视频和图生视频的 REST 与 MCP 网关：用预充值积分提交异步任务，再取回结果。
+- [Ace Data Cloud](https://platform.acedata.cloud/) — 视频生成 API 平台，支持可灵等文生视频与图生视频接口，可按原任务 ID 查询状态并取回成片，生成按用量计费。
 
 ## Agent Skills、提示词与导演技能
 
