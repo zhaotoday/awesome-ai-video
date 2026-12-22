@@ -47,6 +47,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 ### 分镜与预演
 
 - [Shotline](https://naicongh.gumroad.com/l/shotline) — 离线浏览器分镜台：把简报整理成带时长的镜头表，锁定角色、服装和道具，再导出 JSON、CSV 或 Markdown 提示词。
+- [VideoPromptMaker](https://videopromptmaker.com/) — 免费浏览器 AI 视频导演台与可视镜头目录：120+ 运镜/光影/3D 暖白泥塑与 2D 分镜表情、26 组潜台词身体动作与 3D 运镜工作台，一键编译 Seedance / 可灵 / Veo / Runway / 海螺提示词。
 
 ### 画布与节点工作流
 
