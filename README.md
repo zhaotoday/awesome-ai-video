@@ -315,6 +315,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [RelayClaw](https://relayclaw.cdnfg.com/) — AI 模型网关和管理台。站点说明是用来接入和管理模型。
 - [i2v.ai](https://i2v.ai/) — 图片和视频模型的 API 与 MCP 网关：多个模型走同一套接口，付费任务先报价，可设置单次消费上限。
 - [Giky API](https://gikyapi.com/) — 文生视频和图生视频的 REST 与 MCP 网关：用预充值积分提交异步任务，再取回结果。
+- [ModelRush](https://modelrush.ai/) — 图片和视频模型的按量付费 API：一个密钥调用 Wan 3、Seedance 2.6、HappyWan 等模型，视频按输出秒数计费，预充值、无订阅。
 
 ## Agent Skills、提示词与导演技能
 
