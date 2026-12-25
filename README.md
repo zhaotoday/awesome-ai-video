@@ -90,6 +90,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [JollyToday / GhostCut](https://jollytoday.com/) — JollyToday / GhostCut：擦除硬字幕、语音翻译，并在 100+ 语种配音；面向短剧与电商批量本地化，可走 API。
 - [Vozo](https://www.vozo.ai/) — 视频翻译与配音：160+ 语种译制、声线克隆、口型同步、字幕和画面文字替换，并提供 API。
 - [NextSub](https://www.nextsub.cn/) — NextSub：本地字幕识别和对齐，素材默认留在本机。
+- [NeuLume OCR](https://ocr.neulume.ai/video/) — NeuLume OCR：识别视频中的硬字幕并导出 SRT / WebVTT，支持按时间戳全文检索，也可批量 OCR 图片；提供本地 stdio MCP 服务（商业服务，有免费试用额度）。
 
 ### 广告与轻量成片
 
