@@ -47,6 +47,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 ### 分镜与预演
 
 - [Shotline](https://naicongh.gumroad.com/l/shotline) — 离线浏览器分镜台：把简报整理成带时长的镜头表，锁定角色、服装和道具，再导出 JSON、CSV 或 Markdown 提示词。
+- [Seeli.ai](https://seeli.ai/storyboard-ai) — 免写提示词的 AI 视频智能体与分镜台：输入想法、剧本、图片或网页链接 0 积分生成可编辑分镜，支持角色脸声锁定与停帧单镜快修，同一永不过期积分钱包调用 Seedance 2.6、HappyWan 45 秒有声视频与 Seedream 5.5（无月费订阅）。
 
 ### 画布与节点工作流
 
