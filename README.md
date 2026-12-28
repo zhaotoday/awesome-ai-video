@@ -474,6 +474,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [lanshu-awesome-ai-video-kit](https://github.com/cclank/lanshu-awesome-ai-video-kit) `496` — 企业 AI 视频制作工具包，包含 411 条提示词、15 个模型、7 个 Claude Skill 和 14 篇方法论文章。
 - [awesome-ai-video-models](https://github.com/Anil-matcha/awesome-ai-video-models) `227` — 持续更新的 AI 视频模型对比：哪个模型、走哪家 API、什么价格、多快，方便选型而不是只看 Demo。
 - [ai-creator-academy](https://github.com/Anil-matcha/ai-creator-academy) `60` — 面向创作者和代理商的免费生成式 AI 课程：图像、视频、音频怎么做成可交付内容。
+- [awesome-higgsfield](https://github.com/reopt-ai/awesome-higgsfield) `1` — Higgsfield 资料清单（英文 / 韩文）：官方文档、教程、提示词、Agent Skills、MCP 工具、开源替代方案，以及正反两面的使用评价。
 
 ## 多平台分发
 
