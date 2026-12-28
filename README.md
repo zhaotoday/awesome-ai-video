@@ -18,6 +18,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [Vidmoat](https://vidmoat.com/) — 把素材交给 Agent，在可改的时间线上切镜、加字幕和调色；Claude、Cursor 也能经 MCP 改同一条时间线，导出 MP4。
 - [Remotion](https://www.remotion.dev/) — 用 React 编写视频并渲染成 MP4，给人和编程 Agent 共用的程序化成片框架。
 - [Recut](https://tryrecut.com/) — 创意 Agent：用一句话编排 fal、Replicate 和 ElevenLabs 上的模型，每一步的结果留在时间线上对比和重跑。
+- [CutHop](https://cuthop.com/) — 浏览器 AI 音乐视频工作台：导入音轨检测 BPM 与节拍轴，按节拍排分镜并生成画面，可导出 Spotify Canvas；免登录可用。
 
 ### 模型
 
