@@ -399,6 +399,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [aliang-skills](https://github.com/aliang2052/aliang-skills) `33` — 一句话走完的 AIGC Skills 合集，其中包含短剧成片、配音和多人播客。
 - [Speclip 短剧解说 Skill](https://skillsmp.com/creators/linyqh/speclip-skills/short-drama-video-drama-explainer) — SkillsMP 上的 drama-explainer：解说配音穿插原片高张力片段，产出可剪脚本、配音、分镜和短剧解说成片。
 - [Launchry Cold Start](https://github.com/SnapSnap-LLC/awesome-gpt-6-2-sol-videos/tree/main/skills/launchry-cold-start) — 给 Codex 和 Claude Code 的产品演示片 Skill：把一项功能做成可改的 HTML 影片和镜头。
+- [awesome-video-skills](https://github.com/awesome-video-skills/awesome-video-skills) — 给 Claude Code 的代码成片 Skill：写脚本、画面、动效、本地配音和音效，渲染成 MP4 并自动检查；也能抓取真实网站画面、按转写剪口播。
 
 ## 手绘讲解与白板动画
 
