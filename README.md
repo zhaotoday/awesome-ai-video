@@ -315,6 +315,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [RelayClaw](https://relayclaw.cdnfg.com/) — AI 模型网关和管理台。站点说明是用来接入和管理模型。
 - [i2v.ai](https://i2v.ai/) — 图片和视频模型的 API 与 MCP 网关：多个模型走同一套接口，付费任务先报价，可设置单次消费上限。
 - [Giky API](https://gikyapi.com/) — 文生视频和图生视频的 REST 与 MCP 网关：用预充值积分提交异步任务，再取回结果。
+- [元铂AI](https://yuanboai.pro/) — 视频与图像多模型 API、无限画布与 MCP / ComfyUI 网关：同一套接口调 Seedance、MiniMax H3、可灵等模型，支持按秒计费与生成失败自动退分，并提供开源 [MCP Server](https://github.com/Tony-Fast/yuanbo-mcp-server) 与 [ComfyUI 节点](https://github.com/Tony-Fast/ComfyUI-Yuanbo)。
 
 ## Agent Skills、提示词与导演技能
 
