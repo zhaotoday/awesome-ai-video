@@ -58,6 +58,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [Takeboard](https://fourques.github.io/Takeboard/) — Takeboard：在浏览器里打开的 ComfyUI 向创作画布。
 - [Helios](https://helios.sdd.cash/gallery) — 自托管生成式 AI 桌面端的作品廊，可看图像和视频生成结果。开源仓库在生成工作室一节。
 - [Floart](https://books-art.com/) — 设计师用的无限画布。可以排图片、音频和 3D，也有 TVC 和短剧 Agent，视频模型包括 Seedance、可灵和 Vidu。
+- [FariVideo](https://farivideo.com/zh-CN) — 多模型 AI 视频工作台与照片转视频应用：内置对话式 24 镜分镜器、0 积分剧本诊断、节点画布 `@Image1` 角色参考锁定与 65+ 创作技能（短剧漫剧、电商 UGC、3D 机械剖面、OpusCar 99 种动效风格），支持 Seedance、可灵、Veo、Wan 等模型及 Web / iOS / Android 多端使用。
 
 ### 短剧、漫剧与成片
 
