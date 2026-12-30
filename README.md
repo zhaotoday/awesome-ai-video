@@ -505,3 +505,4 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [阿里云 高燃混剪参数](https://help.aliyun.com/zh/ims/use-cases/create-highlight-videos) — 阿里云高燃混剪参数说明：SmoothHighlight 等策略，以及 InputConfig / EditingConfig 的配置与示例。
 - [阿里云 SubmitScreenMediaHighlightsJob](https://www.alibabacloud.com/help/zh/ims/developer-reference/api-ice-2020-11-09-submitscreenmediahighlightsjob) — SubmitScreenMediaHighlightsJob：提交高燃混剪异步任务，输入短剧等素材，自动识别高光并回调任务 ID。
 - [百度智能云 VOD](https://cloud.baidu.com/doc/VOD/s/1m5lxhdlf) — 百度智能云 VOD：采集上传、存储、智能处理、审核、分发到播放的一站式点播，可挂工作流做媒资处理。
+- [YWave Global Studio](https://studio.imzyw.com/canvas) - Browser Infinite Canvas & 16-tool hosted Streamable HTTP MCP (`https://studio.imzyw.com/api/mcp`) aggregating 40+ flat-rate AI video/image/audio models (Seedance 2.6, MAGI 2.5, Kling 4.5, HappyWan 45s) with one-click CapCut/FCPXML/EDL timeline export. Open-source MIT kit: [ywave-studio-kit](https://github.com/yuanweizhang94-crypto/ywave-studio-kit).
