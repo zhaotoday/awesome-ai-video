@@ -123,6 +123,10 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [易可图](https://www.yiketu.com/) — 电商做图：商品套图、爆款图复刻，以及带货视频。
 - [绘蛙](https://www.ihuiwa.com/) — 阿里的电商 AI 设计工具，已停止维护。
 
+### 直播换脸与虚拟形象
+
+- [LiveMorph](https://livemorph.app/) — 浏览器实时换脸、虚拟试衣与 AI 形象直播工具：云端推理不占本地显卡，最高 30 FPS，配 Windows / macOS 虚拟摄像头接入 OBS、Discord、Zoom、TikTok LIVE 等。
+
 ## 短剧 / 漫剧 / 影视工业化生产
 
 - [Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) `25,344` — AI 短剧与漫剧创作平台，在无限画布上管理剧本、分镜、角色和场景，结合智能体与可视化工作流生成图像和视频。
