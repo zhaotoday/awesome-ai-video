@@ -315,6 +315,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [RelayClaw](https://relayclaw.cdnfg.com/) — AI 模型网关和管理台。站点说明是用来接入和管理模型。
 - [i2v.ai](https://i2v.ai/) — 图片和视频模型的 API 与 MCP 网关：多个模型走同一套接口，付费任务先报价，可设置单次消费上限。
 - [Giky API](https://gikyapi.com/) — 文生视频和图生视频的 REST 与 MCP 网关：用预充值积分提交异步任务，再取回结果。
+- [Revana](https://revana.si/unified-ai-api) — 统一 AI 视频、图像、音频与大语言模型 REST/MCP 网关：一个 API Key 按秒/按张计费调用 180+ 媒体模型（Seedance 2.6/2.5、Veo 3.1、Kling 4.5/4.0、Wan 3.0、MiniMax H3 等），支持自动故障转移并公开 20 万+ 生产任务延迟基准数据。
 
 ## Agent Skills、提示词与导演技能
 
