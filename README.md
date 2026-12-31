@@ -32,6 +32,11 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [Seedance Now](https://seedancenow.com/) — 独立的多模型视频工作室：可调用 Seedance、可灵、Wan 和 MiniMax 做文生视频和图生视频。与字节跳动无关。
 - [Cyanvid](https://cyanvid.com/) — 多模型视频工作室：文生视频和图生视频，生成前给出积分报价，模型包括 Wan、Seedance、可灵和 Veo。
 - [Wan 2.7 Studio](https://wan27.org/wan2-2-free) — 第三方 Wan 视频生成工作室，可在线试用 Wan 2.2，并提供 ComfyUI 工作流、模型下载和显存选配指南。
+- [AIVD](https://aivd.ai/) — 多模型视频工作室：用同一份积分调用 Seedance、可灵、Veo、HappyWan、Wan 和 MiniMax H3 等模型，生成前标出积分，失败自动退回。
+- [KeyCine](https://keycine.com/) — 独立多模型视频工作室：文生视频、图生视频和首尾帧，可并排对比模型，生成前标出积分，默认私有存储。
+- [HappyWan](https://happywanai.art/) — 独立的 HappyWan 视频工作室：文生视频、图生视频和多参考生成，带原生音频。与阿里云、通义万相无关。
+- [H3 MiniMax](https://h3minimax.com/) — 独立的 MiniMax H3 网页工作室：文生视频和图生视频，4–15 秒，768P 或 2K。与 MiniMax 无关。
+- [Kleo](https://kleooai.com/) — 对话式创作工作室：用 Seedance、可灵、HappyWan、MiniMax 等模型出视频、图片、配音和短片，生成前给出积分价格，并提供远程 MCP。
 
 ### 高光、理解与复刻
 
@@ -47,6 +52,9 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 ### 分镜与预演
 
 - [Shotline](https://naicongh.gumroad.com/l/shotline) — 离线浏览器分镜台：把简报整理成带时长的镜头表，锁定角色、服装和道具，再导出 JSON、CSV 或 Markdown 提示词。
+- [Seeli.ai](https://seeli.ai/storyboard-ai) — 分镜台：用想法、剧本或参考图排出可改的分镜，锁定角色脸和声音，再把通过的镜头渲成视频。规划分镜不扣积分。
+- [VideoPromptMaker](https://videopromptmaker.com/) — 浏览器分镜和提示词台：把一句想法拆成镜头，写出 Seedance、可灵、Veo、Sora 等模型能用的提示词，本身不出片。
+- [NicheCue](https://facelessyoutubeniches.com/zh/) — 免费的无露脸 YouTube 选题和分拍大纲库，中英双语，不登录。它不自动成片。
 
 ### 画布与节点工作流
 
@@ -58,6 +66,10 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [Takeboard](https://fourques.github.io/Takeboard/) — Takeboard：在浏览器里打开的 ComfyUI 向创作画布。
 - [Helios](https://helios.sdd.cash/gallery) — 自托管生成式 AI 桌面端的作品廊，可看图像和视频生成结果。开源仓库在生成工作室一节。
 - [Floart](https://books-art.com/) — 设计师用的无限画布。可以排图片、音频和 3D，也有 TVC 和短剧 Agent，视频模型包括 Seedance、可灵和 Vidu。
+- [FariVideo](https://farivideo.com/zh-CN) — 多模型视频工作台：对话写分镜、快速出片，也能在画布上串镜头；照片转视频，支持 Web、iOS 和 Android。
+- [YWave](https://studio.imzyw.com/canvas) — 独立的无限画布工作室：节点工作流和托管 MCP，可导出剪映草稿和 FCPXML。开源套件在无限画布一节。
+- [MiaoImg](https://miaoimg.com/) — 桌面端无限画布：角色、分镜、镜头和成片放在同一画布上，带 3D 导演台，也可交给 Claude Code、Codex。
+- [Nor Canvas](https://norcanvas.com/) — 托管的无限画布：生成并连接图片、文本和短视频，也可走 API 和 MCP。站点禁止色情内容。
 
 ### 短剧、漫剧与成片
 
@@ -102,6 +114,9 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [DeepSeen](https://deepseen.ai/) — 面向跨境卖家的图片和视频内容生产线。
 - [ViewGum](https://viewgum.com/) — 输入一行主题，生成带配音、字幕和音效的 9:16 竖屏短视频，可对话修改后导出 MP4，也提供远程 MCP。
 - [ReelsMakerAI](https://reelsmakerai.com/) — 输入主题、脚本或文章链接，生成带配音、字幕和配乐的竖屏短视频，可在时间线上编辑并定时发布。
+- [MakeAIVideo](https://makeaivideo.ai/) — 无露脸频道成片：按主题规划栏目、写稿、配音并生成 AI 画面，可定时发到 YouTube、TikTok 等平台。
+- [CutHop](https://cuthop.com/) — 音乐视频工作台：上传歌曲和参考图，在可改的分镜里排镜头，按镜生成并导出 MP4。
+- [NENE](https://nene.video/talkpix-alternative) — 一张人像生成对口型口播短片。仅限已成年且授权的人物，或原创角色。
 
 ### 设计与电商创作
 
@@ -122,6 +137,11 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [栖影 AI](https://qiyinghub.com/) — 电商图生视频和商品视觉，可接 Sora、Veo、Seedance 等模型。
 - [易可图](https://www.yiketu.com/) — 电商做图：商品套图、爆款图复刻，以及带货视频。
 - [绘蛙](https://www.ihuiwa.com/) — 阿里的电商 AI 设计工具，已停止维护。
+- [BrickGPT](https://brickgpt.online/) — 独立工具：用一张成品积木照片生成步骤图和短拼装视频，供演示，不提供经核验的实物拼装说明。与学术 BrickGPT 项目无关。
+
+### 换脸与直播
+
+- [LiveMorph](https://livemorph.app/) — 浏览器实时换脸、虚拟试衣和风格化，并提供 Windows / macOS 虚拟摄像头，接入 OBS、Discord、Zoom。使用他人肖像须取得授权。
 
 ## 短剧 / 漫剧 / 影视工业化生产
 
@@ -154,6 +174,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [youmedhub](https://github.com/kociii/youmedhub) `126` — AI 分镜脚本工具：上传短视频拆成景别、运镜和台词，也可从零写分镜，并导出 Excel。
 - [comfyui-auto-drama](https://github.com/qiukaihui/comfyui-auto-drama) `86` — 用 ComfyUI 和 MiniMax H3 串起来的短剧流水线：剧本、参考资产、批量生成和合成。
 - [dsh-short-video-studio](https://github.com/fengyungithub/dsh-short-video-studio) `58` — DeepSeek Harness 上的本地短剧画布：生成走本机 ComfyUI，可放大到 2K / 4K。
+- [drama-mesh](https://github.com/Zoybzo/drama-mesh) `0` — 剧网工坊：开源 Web 短剧和漫剧工作台，局域网多人协作，带质检门、2D 走位、无限画布和 1080p 导出。
 - [2026年风口项目：AI漫剧怎么做？](https://juejin.cn/post/7594722586732789766) — 掘金上的 AI 漫剧入门教程，按步骤说明怎么做。
 - [我用AI做了一个48秒的真人精品漫剧](https://juejin.cn/post/7623609603088367631) — 用 AI 做出 48 秒真人漫剧的实操记录。
 
@@ -234,6 +255,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [ai-highlight-clip](https://github.com/toki-plus/ai-highlight-clip) `110` — 长视频高光剪辑：Whisper 转写 + LLM 评分和标题，把课程、访谈、直播回放切成一批可发短视频，PyQt5 + FFmpeg。
 - [dsh-video-lens](https://github.com/dundunhan/dsh-video-lens) `107` — 给文本 Agent 看视频：按场景抽帧，结合视觉模型和可选语音转写。
 - [ai-mixed-cut](https://github.com/toki-plus/ai-mixed-cut) `98` — 高客单向混剪引擎：先解构爆款结构再重构素材，自动生成高还原、偏原创的短视频（LLM + FFmpeg）。
+- [hookcut-mcp](https://github.com/CancelYourSaas/hookcut-mcp) `0` — 本机 MCP：把长视频切成带字幕的竖屏短片，由 Agent 挑选片段。
 
 ## 时间线剪辑器、无损切割与草稿导出
 
@@ -292,8 +314,11 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [ComfyUI-MiniMax-H3-Studio](https://github.com/thaakeno/ComfyUI-MiniMax-H3-Studio) `148` — ComfyUI 上的 MiniMax H3 静帧工作室，生成时可以带参考图。
 - [minimax-h3-opencode-skills](https://github.com/unknowlei/minimax-h3-opencode-skills) `146` — OpenCode 用 H3 技能包：导演、路由、多镜规划、提示词生成与成片复审。
 - [reference-video-director](https://github.com/sgyno09-source/reference-video-director) `139` — 参考视频导演：以参考片约束 H3 / 参考视频向生成，对齐运动、节奏与镜头语言。
+- [Colab-Tools](https://github.com/LJMStark/Colab-Tools) `64` — 开源桌面端：在 Google Colab 上跑 MiniMax H3 的 ComfyUI 工作流，支持 GPU 队列回退和空闲关机。
 - [minimax-h3-video-skill](https://github.com/madersasuke/minimax-h3-video-skill) `12` — 风格参考驱动的本地 H3 Skills：PV、MAD、动效、字效、BGM 同步，经 ComfyUI 出片。
 - [minimax-desgin-plugin](https://github.com/MiniMax-AI/minimax-desgin-plugin) `12` — MiniMax Design 的 ComfyUI 插件源码：工作流界面和 Python 推理后端，可在本地跑 H3。
+- [ComfyUI-Yuanbo](https://github.com/Tony-Fast/ComfyUI-Yuanbo) `0` — 元铂AI 的 ComfyUI 节点：调用多家云端视频和图像模型，失败自动退分。
+- [comfyui-wan2-video-api-on-rented-gpu](https://github.com/cloudgpu-app/comfyui-wan2-video-api-on-rented-gpu) `0` — 在租用 GPU 上部署 ComfyUI 与 Wan 视频生成 API：显存预检、批量脚本和安装说明。
 - [MiniMax Design Plugin 说明](https://www.jxxy.net/ai/articles/minimax-design-plugin-comfyui-local-inference-open-source/) — 觉醒 AI 对这份插件的说明：前端工作流和 H3 本地推理代码已按 GPL-3.0 公开。
 - [Minimax H3 Director Cut 讨论](https://lcz.me/topic/1240/2) — 抡锤者论坛上的讨论。作者在做一套本地 H3 导演剪辑台，仓库就是上面的 [MiniMax-H3-Director-Cut-Studio](https://github.com/karuvanan/MiniMax-H3-Director-Cut-Studio)，项目页在 [lcz.me/project/dcs](https://lcz.me/project/dcs)。帖子里也在对照 MiniMax Design。
 
@@ -315,6 +340,12 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [RelayClaw](https://relayclaw.cdnfg.com/) — AI 模型网关和管理台。站点说明是用来接入和管理模型。
 - [i2v.ai](https://i2v.ai/) — 图片和视频模型的 API 与 MCP 网关：多个模型走同一套接口，付费任务先报价，可设置单次消费上限。
 - [Giky API](https://gikyapi.com/) — 文生视频和图生视频的 REST 与 MCP 网关：用预充值积分提交异步任务，再取回结果。
+- [Revana](https://revana.si/unified-ai-api) — 视频、图像、音乐和对话模型的统一 API 与 MCP：按秒或按张预付，失败不计费。
+- [元铂AI](https://yuanboai.pro/) — 视频和图像多模型 API 网关：同一套接口调用 MiniMax H3、Seedance、可灵、Veo、Wan 等，失败自动退分。开源 MCP 和 ComfyUI 节点见对应仓库。
+- [Ace Data Cloud](https://platform.acedata.cloud/) — 统一 API：对话、图像、音乐和视频走同一密钥，模型包括可灵、Veo、Seedance 和 Wan，按量计费。
+- [Muart](https://muart.ai/) — 独立的图像、视频和音频 API：同一密钥调用多家模型，任务前报价，失败退回积分，并提供 MCP。
+- [HaryAI](https://haryai.com/zh) — 视频、图片和对话模型的折扣商店：同一份按量余额调用多家模型，也提供 OpenAI / Anthropic 兼容接口。
+- [土豆API](https://api-us.ai-tudou.net) — OpenAI 兼容的多模型网关：对话、图像和视频走同一套接口，通道失败会切到可用线路。
 
 ## Agent Skills、提示词与导演技能
 
@@ -397,6 +428,13 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [roblox-style-video](https://github.com/yuzhang-zhong/roblox-style-video) `59` — 方块人竖屏短视频 Skill：锁定角色比例，出四镜头分镜和本地 3D 预演，再写成可灵、即梦、海螺等模型的提示词。
 - [dsh-directorx](https://github.com/LaplaceYoung/dsh-directorx) `56` — DeepSeek Harness 插件：视频、图像和音频 Skill，并可配置视觉和视频模型。
 - [aliang-skills](https://github.com/aliang2052/aliang-skills) `33` — 一句话走完的 AIGC Skills 合集，其中包含短剧成片、配音和多人播客。
+- [awesome-video-skills](https://github.com/awesome-video-skills/awesome-video-skills) `24` — 给 Claude Code、Codex 等 Agent 的视频 Skills：写稿、画面、动效、配音，渲染成片并检查。
+- [minecraft-style-video](https://github.com/yuzhang-zhong/minecraft-style-video) `7` — 方块体素短视频 Skill：锁定角色和方块比例，出竖屏分镜和本地 3D 预演，再写成视频模型提示词。
+- [awesome-muse-video-2-videos](https://github.com/mofa-si/awesome-muse-video-2-videos) `7` — Meta Muse Video 2 的案例、提示词和可安装 Skill，并接到 SunoMV MCP。
+- [lego-style-video](https://github.com/yuzhang-zhong/lego-style-video) `4` — 积木定格短片 Skill：锁定人仔比例，出分镜和本地关键帧，再写成视频模型提示词。
+- [sunomv-skill](https://github.com/mofa-si/sunomv-skill) `2` — SunoMV 的 Agent Skills 和 MCP：把 Suno 歌曲或提示词做成带声音的音乐视频。
+- [anime-sakuga-restore](https://github.com/B1lli/anime-sakuga-restore) `0` — AI 动漫成片精修 Skill 和 CLI：超分、锁色、去闪烁，并检查卡顿。
+- [yuanbo-mcp-server](https://github.com/Tony-Fast/yuanbo-mcp-server) `0` — 元铂AI 的 MCP：让 Agent 调用视频、图像生成、超分和去字幕。
 - [Speclip 短剧解说 Skill](https://skillsmp.com/creators/linyqh/speclip-skills/short-drama-video-drama-explainer) — SkillsMP 上的 drama-explainer：解说配音穿插原片高张力片段，产出可剪脚本、配音、分镜和短剧解说成片。
 - [Launchry Cold Start](https://github.com/SnapSnap-LLC/awesome-gpt-6-2-sol-videos/tree/main/skills/launchry-cold-start) — 给 Codex 和 Claude Code 的产品演示片 Skill：把一项功能做成可改的 HTML 影片和镜头。
 
@@ -427,6 +465,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [dsh-plugin-aigc-canvas](https://github.com/HuanLinOTO/dsh-plugin-aigc-canvas) `18` — DeepSeek Harness 插件：无限画布，带 ffmpeg 后处理和重抽。
 - [MagicPot](https://github.com/MagicPotTeam/MagicPot-Terrarium) `16` — 桌面 AI 工作台：把对话、ComfyUI、参考画布和视频生成放在同一个客户端里。
 - [zaowu](https://github.com/wqe1212/zaowu) `3` — 造物：本地桌面创作台，把对话展开成可读的节点流程，带无限画布和 3D 导演台，并用本机 FFmpeg 导出 1080P。
+- [ywave-studio-kit](https://github.com/yuanweizhang94-crypto/ywave-studio-kit) `0` — YWave 的开源漫剧分镜工作台：带 MCP、CLI 和 Agent Skill，可导出剪映草稿。
 
 ## 语音、配音与转写
 
@@ -465,6 +504,8 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [video-analyse](https://github.com/ta867070117/video-analyse) `675` — 短视频解析接口：覆盖抖音、快手、小红书、微博等平台的去水印解析，给下载和二次加工接 API。
 - [turbores](https://github.com/Vanilagy/turbores) `221` — 浏览器里的 WASM Apple ProRes 解码器：支持 422 / 4444 各档，可和 Mediabunny、WebCodecs 一起用。
 - [video-parser](https://github.com/wwwzhouhui/video-parser) `207` — 解析并下载抖音、B 站、小红书、快手等平台的无水印视频，再用视觉模型提取内容。
+- [净影 VidTidy](https://vidtidy.cn/) — 在线视频后处理：擦除硬字幕和水印、高清修复，也可粘贴平台链接解析视频。
+- [RemoveBackgroundFromVideo](https://removebackgroundfromvideo.org/gif-background-remover) — 在线去掉 GIF 和短视频背景，导出透明 GIF 或带透明通道的 WebM。纯色背景可在浏览器本地抠除。
 
 ## 精选清单与免费 AI 资源
 
@@ -474,6 +515,8 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [lanshu-awesome-ai-video-kit](https://github.com/cclank/lanshu-awesome-ai-video-kit) `496` — 企业 AI 视频制作工具包，包含 411 条提示词、15 个模型、7 个 Claude Skill 和 14 篇方法论文章。
 - [awesome-ai-video-models](https://github.com/Anil-matcha/awesome-ai-video-models) `227` — 持续更新的 AI 视频模型对比：哪个模型、走哪家 API、什么价格、多快，方便选型而不是只看 Demo。
 - [ai-creator-academy](https://github.com/Anil-matcha/ai-creator-academy) `60` — 面向创作者和代理商的免费生成式 AI 课程：图像、视频、音频怎么做成可交付内容。
+- [awesome-higgsfield](https://github.com/reopt-ai/awesome-higgsfield) `1` — Higgsfield 资料清单：官方文档、教程、提示词、Agent Skills、MCP 和开源替代方案。
+- [open-faceless-youtube-script-templates](https://github.com/a1027986420-debug/open-faceless-youtube-script-templates) `0` — NicheCue 的无露脸 YouTube 脚本模板和选题大纲，中英双语，MIT。
 
 ## 多平台分发
 
