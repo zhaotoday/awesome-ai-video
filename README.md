@@ -344,8 +344,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [元铂AI](https://yuanboai.pro/) — 视频和图像多模型 API 网关：同一套接口调用 MiniMax H3、Seedance、可灵、Veo、Wan 等，失败自动退分。开源 MCP 和 ComfyUI 节点见对应仓库。
 - [Ace Data Cloud](https://platform.acedata.cloud/) — 统一 API：对话、图像、音乐和视频走同一密钥，模型包括可灵、Veo、Seedance 和 Wan，按量计费。
 - [Muart](https://muart.ai/) — 独立的图像、视频和音频 API：同一密钥调用多家模型，任务前报价，失败退回积分，并提供 MCP。
-- [HaryAI](https://haryai.com/zh) — 视频、图片和对话模型的折扣商店：同一份按量余额调用多家模型，也提供 OpenAI / Anthropic 兼容接口。
-- [土豆API](https://api-us.ai-tudou.net) — OpenAI 兼容的多模型网关：对话、图像和视频走同一套接口，通道失败会切到可用线路。
+- [土豆API](https://api.ai-tudou.net) — OpenAI 兼容的多模型网关：对话、图像和视频走同一套接口，通道失败会切到可用线路。
 
 ## Agent Skills、提示词与导演技能
 
