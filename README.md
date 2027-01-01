@@ -10,7 +10,6 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 
 - [剪映 CapCut](https://www.capcut.cn/) — 剪映 CapCut：一站式 AI 成片、图片设计、配音与多轨精剪，草稿生态是很多开源流水线的导出目标。
 - [Diffusion Studio](https://diffusion.studio/) — 面向人和编程 Agent 的开源剪辑器：浏览器可直接剪，桌面端用 dapi 看片、改时间线并导出。
-- [OpenReel](https://openreel.video/) — OpenReel 官网：和 AI Agent 对话就能改完整时间线，可接 OpenAI / Anthropic / 自建端点，本地优先、MIT。
 - [Speclip](https://speclip.com/) — Speclip 桌面 AI 剪辑：VibeCut 把自然语言变成 macOS / Windows 上的多轨编辑，面向创作者本机出片。
 - [KinoCut](https://kinocut.dev/) — 本地优先的 Agent 视频剪辑站：FFmpeg 工具带预检、质量门和 Video Receipt，提供 MCP、Python 客户端和 kino CLI。
 - [CutAgent](https://cutagent.online/) — CutAgent：汇总本地 TTS、ASR、视频处理与工作站部署的一键启动整合，偏分镜 / 广告向剪辑环境。
@@ -29,7 +28,6 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [Sand.ai](https://sand.ai/) — Sand.ai 的 MAGI-2：单次生成最长约 30 秒、带原生音频的 1080P 视频，支持多模态参考、精确编辑和自动运镜。
 - [AI Chili](https://aichili.ai/) — 自研 Chili 2.0：文生视频、图生视频和数字人口播，最长约 30 秒、1080P，也可把模型部署到私有云。
 - [ArtBox](https://artbox.top/) — Artdance 视频生成 API：文生视频、图生视频，以及多图、多视频和音频参考。
-- [Seedance Now](https://seedancenow.com/) — 独立的多模型视频工作室：可调用 Seedance、可灵、Wan 和 MiniMax 做文生视频和图生视频。与字节跳动无关。
 - [Cyanvid](https://cyanvid.com/) — 多模型视频工作室：文生视频和图生视频，生成前给出积分报价，模型包括 Wan、Seedance、可灵和 Veo。
 - [Wan 2.7 Studio](https://wan27.org/wan2-2-free) — 第三方 Wan 视频生成工作室，可在线试用 Wan 2.2，并提供 ComfyUI 工作流、模型下载和显存选配指南。
 - [AIVD](https://aivd.ai/) — 多模型视频工作室：用同一份积分调用 Seedance、可灵、Veo、HappyWan、Wan 和 MiniMax H3 等模型，生成前标出积分，失败自动退回。
@@ -136,7 +134,6 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [Flux Art](https://flux-art.net/zh) — 多模型视觉创作台：图片和视频生成，也做电商主图和详情图。
 - [栖影 AI](https://qiyinghub.com/) — 电商图生视频和商品视觉，可接 Sora、Veo、Seedance 等模型。
 - [易可图](https://www.yiketu.com/) — 电商做图：商品套图、爆款图复刻，以及带货视频。
-- [绘蛙](https://www.ihuiwa.com/) — 阿里的电商 AI 设计工具，已停止维护。
 - [BrickGPT](https://brickgpt.online/) — 独立工具：用一张成品积木照片生成步骤图和短拼装视频，供演示，不提供经核验的实物拼装说明。与学术 BrickGPT 项目无关。
 
 ### 换脸与直播
@@ -340,11 +337,9 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [RelayClaw](https://relayclaw.cdnfg.com/) — AI 模型网关和管理台。站点说明是用来接入和管理模型。
 - [i2v.ai](https://i2v.ai/) — 图片和视频模型的 API 与 MCP 网关：多个模型走同一套接口，付费任务先报价，可设置单次消费上限。
 - [Giky API](https://gikyapi.com/) — 文生视频和图生视频的 REST 与 MCP 网关：用预充值积分提交异步任务，再取回结果。
-- [Revana](https://revana.si/unified-ai-api) — 视频、图像、音乐和对话模型的统一 API 与 MCP：按秒或按张预付，失败不计费。
 - [元铂AI](https://yuanboai.pro/) — 视频和图像多模型 API 网关：同一套接口调用 MiniMax H3、Seedance、可灵、Veo、Wan 等，失败自动退分。开源 MCP 和 ComfyUI 节点见对应仓库。
 - [Ace Data Cloud](https://platform.acedata.cloud/) — 统一 API：对话、图像、音乐和视频走同一密钥，模型包括可灵、Veo、Seedance 和 Wan，按量计费。
 - [Muart](https://muart.ai/) — 独立的图像、视频和音频 API：同一密钥调用多家模型，任务前报价，失败退回积分，并提供 MCP。
-- [土豆API](https://api.ai-tudou.net) — OpenAI 兼容的多模型网关：对话、图像和视频走同一套接口，通道失败会切到可用线路。
 
 ## Agent Skills、提示词与导演技能
 
