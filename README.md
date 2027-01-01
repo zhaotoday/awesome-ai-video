@@ -35,6 +35,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [HappyWan](https://happywanai.art/) — 独立的 HappyWan 视频工作室：文生视频、图生视频和多参考生成，带原生音频。与阿里云、通义万相无关。
 - [H3 MiniMax](https://h3minimax.com/) — 独立的 MiniMax H3 网页工作室：文生视频和图生视频，4–15 秒，768P 或 2K。与 MiniMax 无关。
 - [Kleo](https://kleooai.com/) — 对话式创作工作室：用 Seedance、可灵、HappyWan、MiniMax 等模型出视频、图片、配音和短片，生成前给出积分价格，并提供远程 MCP。
+- [Veselo AI](https://veselo.ai/en/) — 统一多模态 AI 工作室与 API 网关：聚合 40 家提供商的 304 个实时模型（含 Seedance、可灵、Wan、MiniMax H3、图像、TTS/音乐、STT 与 LLM），按量计费、无订阅锁定，并提供 OpenAI/Anthropic 兼容接口与 OAuth 2.1 远程 MCP（[SDK](https://github.com/KOLAYDER69/veselo-ai)）。
 
 ### 高光、理解与复刻
 
