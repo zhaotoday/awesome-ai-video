@@ -172,6 +172,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [comfyui-auto-drama](https://github.com/qiukaihui/comfyui-auto-drama) `86` — 用 ComfyUI 和 MiniMax H3 串起来的短剧流水线：剧本、参考资产、批量生成和合成。
 - [dsh-short-video-studio](https://github.com/fengyungithub/dsh-short-video-studio) `58` — DeepSeek Harness 上的本地短剧画布：生成走本机 ComfyUI，可放大到 2K / 4K。
 - [drama-mesh](https://github.com/Zoybzo/drama-mesh) `0` — 剧网工坊：开源 Web 短剧和漫剧工作台，局域网多人协作，带质检门、2D 走位、无限画布和 1080p 导出。
+- [reeltv](https://github.com/26IMT/reeltv) `0` — 开源 AI 短剧创作平台：无限画布串起剧本、分镜、生图/生视频、多轨剪辑与 3D 走位，内置 15 个 Agent 技能和 19 个 MCP 工具，支持 BYOK 与自部署。
 - [2026年风口项目：AI漫剧怎么做？](https://juejin.cn/post/7594722586732789766) — 掘金上的 AI 漫剧入门教程，按步骤说明怎么做。
 - [我用AI做了一个48秒的真人精品漫剧](https://juejin.cn/post/7623609603088367631) — 用 AI 做出 48 秒真人漫剧的实操记录。
 
