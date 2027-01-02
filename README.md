@@ -337,6 +337,7 @@ GitHub 项目按 Star 降序排列。产品与官网先按用途分子类，同�
 - [RelayClaw](https://relayclaw.cdnfg.com/) — AI 模型网关和管理台。站点说明是用来接入和管理模型。
 - [i2v.ai](https://i2v.ai/) — 图片和视频模型的 API 与 MCP 网关：多个模型走同一套接口，付费任务先报价，可设置单次消费上限。
 - [Giky API](https://gikyapi.com/) — 文生视频和图生视频的 REST 与 MCP 网关：用预充值积分提交异步任务，再取回结果。
+- [HotAPI](https://hotapi.ai/) — 面向视频/图像/音频/对话的少限制多模态 AI API 与 MCP 网关：提供 Seedance 2.6 Spicy、Wan 3.0 Spicy 等旗舰模型，按量计费（$10 起充，失败全额自动退款），支持 OpenAPI 3.1、TypeScript/Python SDK、CLI、ComfyUI 与 n8n。
 - [元铂AI](https://yuanboai.pro/) — 视频和图像多模型 API 网关：同一套接口调用 MiniMax H3、Seedance、可灵、Veo、Wan 等，失败自动退分。开源 MCP 和 ComfyUI 节点见对应仓库。
 - [Ace Data Cloud](https://platform.acedata.cloud/) — 统一 API：对话、图像、音乐和视频走同一密钥，模型包括可灵、Veo、Seedance 和 Wan，按量计费。
 - [Muart](https://muart.ai/) — 独立的图像、视频和音频 API：同一密钥调用多家模型，任务前报价，失败退回积分，并提供 MCP。
